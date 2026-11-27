@@ -1,0 +1,939 @@
+
+--- PAGE 1 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 1 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+Scorpio – CAN Protocol  
+ 
+Revision No: 1.0       Date: 28-06-2026 23:40 
+ 
+ 
+Contents 
+Revision History .............................................................................................................. 2 
+1. CAN Protocol ............................................................................................................ 3 
+ 
+
+--- PAGE 2 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 2 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+ 
+Revision History 
+ 
+Rev No Date Revision Data Created / Modified by Approved 
+1.0 14-05-2026 Original Document Navyasri S  
+1.2 26-05-2026 For Can commands Navyasri S  
+1.3 10-06-2026 Velocity n accel decel Navyasri S  
+     
+
+--- PAGE 3 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 3 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+1. CAN Protocol 
+ 
+a. CAN Protocol 
+ 
+The Controller Area Network (CAN) is a serial communications protocol which 
+efficiently supports distributed real‐time control with a very high level of security. Its 
+domain of application ranges from high speed networks to low cost multiplex wiring. In 
+automotive electronics, engine control units, sensors, anti‐skid‐systems, etc. are 
+connected using CAN with bitrates up to 1 Mbit/s. At the same time it is cost effective to 
+build into vehicle body electronics, e.g. lamp clusters electric windows etc. to replace 
+the wiring harness otherwise required. The intention of this specification is to achieve 
+compatibility between any two CAN implementations. Compatibility, however, has 
+different aspects regarding e.g. electrical features and the interpretation of data to be 
+transferred. To achieve design transparency and implementation flexibility CAN has 
+been subdivided into different layers according to the ISO/OSI Reference Model. This 
+document explains the implementation of CAN 2.0 protocol for EP make Servo Drives.  
+b. General Information  
+  
+Following is the brief about the settings for CAN 2.0 protocol implemented inside the 
+servo drive  
+• Baud Rated is 500 KBPS.  
+• Uses Standard Message Identifier (11 Bit)  
+• Data Length is 8 Byte.  
+• Data Byte Order (DBO) for Tx/Rx is MSB First.  
+• One mailbox configured for receive standard frame.  
+• Two mailboxes configured for Auto Answer.  
+• Maximum 512 nodes can be connected on BUS.  
+ 
+c. CAN Commands  
+There is one basic instruction to send command and data to all these modules. The 
+syntax of this command is given below.  
+  
+void SetCANCommand (unsigned int node_no, unsigned int Axis, unsigned int Cmd, long 
+Data);  
+  
+Where,  
+Node no  :  Unsigned 16 bit Node No. to which user wants to send command.  
+Axis      :  Unsigned 16 bit Axis No. of Motion Controller.  
+Cmd  :  Unsigned 16 bit Command code.  
+Data    :  Signed 32 bit data that user want to send to the desired node.  
+ 
+There are two basic commands implemented inside servo drive.  
+• Send Data  
+• Receive Data  
+
+--- PAGE 4 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 4 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+  
+d. Send Data Command:  
+  
+This is used to send data to the drive present on CAN BUS. The node ID of the drive can 
+be set using interface software. Following are the fields that have to be sent at 
+controller side to send data on CAN BUS.  
+• Message Identifier (11 Bit)  
+• Data Bytes (8 Bytes)  
+• Command Code (Byte 1)  
+• Axis Code (Byte 2)  
+• Data (Byte 3 to Byte 6)  
+• Don’t Care (Byte 7 to Byte 8)  
+  
+Node ID is the standard 11 bit message identifier of CAN frame. Axis, Command Code 
+and Data is the part of 8 byte data field of CAN frame. The description of each field is 
+given as follows. 
+ 
+ 
+Actual 
+Byte Index 
+Utility Byte 
+Index Value Description 
+3 0 0x00 DataMsb (MSB) 
+2 1 0x00 DataMsb (LSB) 
+1 2 0x00 Command (MSB = Axis) 
+0 3 0x07 Command (LSB = Cmd = 7) 
+7 4 0x00 Reserved / filler 
+6 5 0x00 Reserved / filler 
+5 6 0x01 DataLsb (MSB) 
+4 7 0x2c DataLsb (LSB = 300) 
+
+
+--- PAGE 5 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 5 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+ 
+Message Identifier (11 Bit):  
+  
+The message identifier is the address (Node ID) of the drive connected on CAN BUS. 
+Only standard Identifier is valid here i.e. 11 bit. The maximum no. of nodes (servo 
+drives) that can be connected on bus is 512. The frame format is given as follows.  
+  
+Bit 10 
+(MSB)  
+Bit 
+9  
+Bit 
+8  
+Bit 
+7 
+Bit 
+6 
+Bit 
+5 
+Bit 
+4 
+Bit 
+3 
+Bit 
+2 
+Bit 
+1  
+Bit 0 
+(LSB) 
+Node ID  
+Data Bytes:  
+  
+User can send 32 bit data with the send command along with command code and axis. 
+The data field is encoded as follows.  
+  
+Bit 15  ‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  
+Bit 63  ‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐
+‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐ 
+Bit  0  
+Data Word 4  Data Word 3  Data Word 2  Data Word 1  
+CAN Data Bytes  
+  
+Bit 
+15  
+Bit 
+14  
+Bit 
+13  
+Bit 
+12  
+Bit 
+11  
+Bit 
+10  
+Bit 
+9  
+Bit 
+8  
+Bit 
+7  
+Bit 
+6  
+Bit 
+5  
+Bit 
+4  
+Bit 
+3  
+Bit 
+2  
+Bit 
+1  
+Bit 
+0  
+   Axis       Command     
+      Data Word 1  
+  
+      
+Bit 
+15  
+Bit 
+14  
+Bit 
+13  
+Bit 
+12  
+Bit 
+11  
+Bit 
+10  
+Bit 
+9  
+Bit 
+8  
+Bit 
+7  
+Bit 
+6  
+Bit 
+5  
+Bit 
+4  
+Bit 
+3  
+Bit 
+2  
+Bit 
+1  
+Bit 
+0  
+      MSW of 32 Bit Data        
+      Data Word 2  
+  
+      
+Bit 
+15  
+Bit 
+14  
+Bit 
+13  
+Bit 
+12  
+Bit 
+11  
+Bit 
+10  
+Bit 
+9  
+Bit 
+8  
+Bit 
+7  
+Bit 
+6  
+Bit 
+5  
+Bit 
+4  
+Bit 
+3  
+Bit 
+2  
+Bit 
+1  
+Bit 
+0  
+      LSW of 32 Bit Data        
+      Data Word 3        
+Bit 
+15  
+Bit 
+14  
+Bit 
+13  
+Bit 
+12  
+Bit 
+11  
+Bit 
+10  
+Bit 
+9  
+Bit 
+8  
+Bit 
+7  
+Bit 
+6  
+Bit 
+5  
+Bit 
+4  
+Bit 
+3  
+Bit 
+2  
+Bit 
+1  
+Bit 
+0  
+      Not Used        
+Data Word 4  
+ 
+The sending order of the data byte in CAN should be MSB first.  
+
+--- PAGE 6 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 6 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+The following table gives all possible command codes implemented.  
+Example:  
+For example there is a drive with node ID 5 is present on the BUS and user want to send 
+Proportional  
+Gain (KP) = 300 to the AXIS 1 of the drive, then the CAN frame format will be as follows.  
+Message Identifier:  
+0  0  0 0 0 0 0 0 1 0 1 
+  Message ID (Node ID) = 5   
+Date Bytes:  
+Code for Axis1 = 0  
+The Command Code for Send KP = 7.  
+0  0  0  0  0 0 0 0 0 0 0 0 0 1 1 1  
+  Data Byte 1     Data Byte 0  
+  Axis = 0h     Command Code =7h  
+  
+0  0  0  0  0 0 0 0 0 0 0 0 0 0 0 0  
+  Data Byte 3  Data Byte2    
+  MSW of 32 Bit KP = 0h    
+  
+0  0  0  0  0 0 0 1 0 0 1 0 1 1 0 0  
+  Data Byte 5  Data Byte4    
+  LSW of 32 Bit KP = 012Ch    
+  
+ x  x  x  x  x x x x x x x x x x x x 
+  Data Byte 7    Data Byte 6    
+   Don’t Care     
+   
+
+--- PAGE 7 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 7 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+e. List of Command Codes:  
+ 
+Command Name  Command Code  
+Set Profile Mode  1  
+Set Open Loop Command  2  
+Set Position     3  
+Set Velocity  4  
+Set Acceleration  5  
+Set Deceleration  6  
+Set KP  7  
+Set Actual Position  11  
+Reset CAN Registers  12  
+Set Motion Complete Band  13  
+Set Motion Error Band  14  
+Set Home Offset  17  
+Limit Check Mode  19  
+Update  20  
+Motor Off  21  
+Motor On  22  
+Reset Drive  23  
+Smooth Stop  24  
+Abrupt Stop  25  
+Homing Mode  26  
+Exit Homing Mode  27  
+Set Current Loop Proportional Gain  29  
+Set Current Loop Integral Gain  30  
+Set Velocity Loop Proportional Gain  31  
+Set Velocity Loop Integral Gain  32  
+Set Velocity Loop Feed Forward 
+Gain 
+33  
+Set Jerk  34  
+Emergency Stop  39 
+Move Position In Deg 40 
+Velocity , Accel n decal for move 
+command  
+41 
+  
+ 
+Move Position in Deg command has to send position in data  every time while giving the 
+command. 
+  
+
+--- PAGE 8 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 8 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+On command – 41 in Can Protocol the velocity and accel decal value can be given 
+ 
+1st byte – AX Data; 
+2nd byte – command; 
+3rd byte – Velocity MSB HI 
+4TH byte – velocity MSB LOW 
+5rd byte – Velocity LSB HI 
+6TH byte – velocity LSB LOW 
+7rd byte – Accel n Decel hi byte 
+8TH byte – Accel n Decel low byte 
+ 
+Ax – 0 -  axis1 , 1 - axis 2(1) 
+Command – 41 for velocity , accel n decel (2) 
+Velocity –(3,4,5,6) 
+Accel n Decel – (7,8) 
+ 
+For example  
+speed – 2000 
+Accel n decal – 4000 
+Ax – axis 1 
+Command – 41  
+ 
+00 29 00 00 07 D0 0F A0 – QUERY sequence 
+Utility sequence - 00 00 00 29 0F A0 07 D0 
+ 
+At first the velocity accel n decal command as to be given – 41, then 40 command 
+with position to execute the move, whatever value given by the can r runtime 
+value not saved into eeprom so the data as to be send for every move command –  
+ 
+Note – never send 0 data in th velocity and acel decel – in 41 command – which 
+eventually leads to command error 
+ 
+ 
+  
+
+--- PAGE 9 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 9 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+To rotate a motor need check if the drive in reset condition are not –  
+ If it is not in reset state give reset command  
+Then follow the sequence - 1, 3, 4, 5, 6, 20 
+• For the move command the data should be in counts for position, velocity, 
+acceleration & deceleration.  
+ 
+ Formulas for converting mm , mm/sec into counts. 
+• POS_FACTOR = (Motor_PPR * 4) / Dist_Per_Rev ; 
+• VEL_FACTOR = POS_FACTOR * 0.001 * 65535; 
+• ACC_DECL_FACTOR = VEL_FACTOR * 0.001; 
+ 
+➢ Position : - 250Deg to counts  
+o  POS_FACTOR = (Motor_PPR * 4) / Dist_Per_Rev; 
+o POS_FACTOR  =  ( 2000 * 4) / 360  =  22.222222 
+o 250Deg = 250 * POS_FACTOR   
+=  250 * 22.2222222 
+=  5,555.5555555 counts 
+ 
+➢ Rpm : - 1000rpm to counts  
+➢ Mm/sec = (RPM / 60) * dpmr; 
+➢ Mm/sec = (1000 / 60) * 360 
+➢ Velocity in mm/sec = 6000 mm/sec 
+➢ Velocity into counts  
+o VEL_FACTOR = POS_FACTOR * 0.001 * 65535; 
+o VEL_FACTOR =  22.222222 * 0.001 * 65535  = 1,456.333333333 
+o 6000 mm/sec = 6000 *  VEL_FACTOR 
+= 6000 * 1,456.333333333 
+= 87, 38,000 counts  
+ 
+➢ Acceleration and Deceleration : -  6000 mm/sec^2  to counts  
+o  ACC_DECL_FACTOR = VEL_FACTOR * 0.001; 
+o ACC_DECL_FACTOR =  1,456.333333333 * 0.001 = 1.456333333 
+o 6000 mm/sec^2  = 6000  *  ACC_DECL_FACTOR 
+= 6000 * 1.456333333 
+                                             = 8,738 counts  
+
+--- PAGE 10 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 10 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+f. Receive Data:  
+  
+For getting data from drive there are two mailboxes inside the drive that will always 
+give encoder position (Encoder feedback), velocity, drive status, and internal CAN 
+status. These two mailboxes are configured for Auto Answer Mode. There are two 
+different node ids for two mailboxes.  
+ 
+RTR Command frame format:- 
+ 
+- ID – mail box | Node ID –  2  * 100 = 200 | 5 = 205 (ID) 
+ 
+ 
+ 
+ 
+ 
+Mailbox 2:  
+ This mailbox of the drive will give you the encoder feedback (positions of both axis) of 
+motor in data byte field of CAN frame. To get the response from this mailbox user have 
+to send CAN frame with bit no 11 of node Id and Remote Transmit Request (RTR) bit of 
+the CAN frame in Set (1) condition with no data. The node Id can be formed as under.  
+  
+
+
+--- PAGE 11 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 11 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+ 
+The data received from this mailbox will be of 8 bytes.  
+  
+32 Bit Actual Position (AXIS_2) : Data Bytes 7 to 4  
+32 Bit Actual Position(AXIS_1) : Data Byte 3 to 0  
+  
+So this 32 bit data you will get divided into 2 16 bit data. So user will have to construct 32 bit 
+data out of two 16 bit data.  
+ 
+Data Bytes:  
+User can send 32 bit data with the send command along with command code and axis. The data 
+field is arranged as follows.  
+  
+Bit 
+15  
+‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  
+Bit 
+63  
+‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐
+‐‐‐‐‐‐‐‐‐‐‐‐‐  
+Bit  
+0  
+Data Word 4  Data Word 3  Data Word 2  Data Word 1  
+CAN data bytes  
+                      Data Byte 7                                                                         Data Byte 6  
+ 
+Data word 4  
+                      Data Byte 5                                                                         Data Byte 4  
+ 
+Data word 3  
+                      Data Byte 3                                                                         Data Byte 2  
+ 
+Bit 
+  
+10 
+  
+ ) 
+MSB 
+( 
+   
+ Bit 
+  
+9 
+   
+ Bit 
+  
+8 
+  
+ Bit 
+  
+7 
+ Bit 
+  
+6 
+ Bit 
+  
+5 
+ Bit 
+  
+4 
+ Bit 
+  
+3 
+ Bit 
+  
+3 
+ Bit 
+  
+1 
+  
+ Bit 
+  
+0 
+  
+( 
+LSB 
+) 
+  
+Node 
+  
+ID 
+  
+Format 
+  
+  
+  
+  
+ Set 
+  
+this 
+  
+bit 
+  
+to 
+  
+get 
+  
+auto 
+  
+answer 
+  
+
+--- PAGE 12 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 12 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+Data word 2  
+                      Data Byte 1                                                                         Data Byte 0  
+ 
+Data word 1  
+Mailbox 4:  
+ This mailbox will give you the internal drive status and CAN status in data byte field of CAN 
+frame. To get the response from this mailbox user have to send CAN frame with bit no 11 of 
+node id and Remote Transmit Request (RTR) bit of the CAN frame in Set (1) condition with no 
+data. The node id can be formed as under.  
+   
+ 
+  
+The data received from this mailbox will be of 8 bytes.  
+32 Bit CAN Status: Data Bytes 7 to 4  
+32 Bit Drive Status: Data Byte 1 to 0  
+So this 32 bit data you will get divided into 2 16 bit data. So user will have to construct 32 bit 
+data out of 2 16 bit data.  
+  
+Data Bytes:  
+ User can send 32 bit data with the send command along with command code and axis. The data 
+field is arranged as follows.  
+  
+Bit 
+15  
+‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  Bit 15  ‐‐‐‐  Bit 0  
+Bit 
+63  
+‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐‐
+‐‐‐‐‐‐‐‐‐‐‐‐‐  
+Bit  
+0  
+Data Word 4  Data Word 3  Data Word 2  Data Word 1  
+CAN data bytes  
+                      Data Byte 7                                                                         Data Byte 6  
+ 
+Bit 
+  
+10 
+  
+ ) 
+MSB 
+( 
+   
+ Bit 
+  
+9 
+   
+ Bit 
+  
+8 
+  
+ Bit 
+  
+7 
+ Bit 
+  
+6 
+ Bit 
+  
+5 
+ Bit 
+  
+4 
+ Bit 
+  
+3 
+ Bit 
+  
+3 
+ Bit 
+  
+1 
+  
+ Bit 
+  
+0 
+  
+( 
+LSB 
+) 
+  
+Node 
+  
+ID 
+  
+Format 
+  
+  
+  
+  
+ Set 
+  
+this 
+  
+bit 
+  
+to 
+  
+get 
+  
+auto 
+  
+answer 
+  
+
+--- PAGE 13 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 13 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+Data word 4  
+                      Data Byte 5                                                                         Data Byte 4  
+ 
+Data word 3  
+                      Data Byte 3                                                                         Data Byte 2  
+ 
+Data word 2  
+                      Data Byte 1                                                                         Data Byte 0  
+ 
+Data word 1  
+ 
+After sending this frame with this node id user will receive 8 bytes of data  
+The encoding of various bits of the Drive Status Register is given in tabular form as follows.  
+Name of fault  Bit(s)  Description  
+Motion Complete Bit  0  Set to 1 when motion is completed. Bit is set based on trajectory 
+generator position only. Reset to 0 when axis is in motion.  
+Homing Complete Bit  1  Set to 1 when homing process is completed.   
+Drive Ready Bit  2  Set to 1 when node is healthy. Reset to 0 when any fault occurs. 
+This will also sets emergency error bit.  
+Motor On Bit  3  Set to 1 when PID is enabled.  
+Motion Error Bit  4  Set to 1 when error between actual profile and calculated profile 
+exceeds the set value. This error also sets emergency error bit.  
+Emergency Error Bit  5  Set to 1 when any emergency condition is generated in drive.  
+Commutation Error Bit  6  Set to 1 when undefined hall state at power on is occurred. Also 
+sets emergency error bit.  
+Command Error Bit   7  Set to 1 when wrong command is given. This will also set 
+emergency error bit.  
+Hall A Bit  8  Indicates level of hall A signal.  
+Hall B Bit  9  Indicates level of hall B signal.  
+Hall C Bit  10  Indicates level of hall C signal.  
+Reserved.    11  Not Implemented, May be 0 or 1.  
+PLIM Continuous  12  Set to 1 when positive limit is cut in stand by condition.  
+NLIM Continuous  13  Set to 1 when negative limit is cut in stand by condition.  
+
+
+--- PAGE 14 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 14 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+PLIM Latched  14  Set to 1 when positive limit is cut while moving. Also sets 
+emergency error bit.  
+NLIM Latched  15  Set to 1 when negative limit is cut while moving. Also sets 
+emergency error bit.  
+In Homing Mode Bit  16  Set to 1 when drive is in homing mode. Reset to 0 when homing is 
+completed.  
+Index Not Found Bit  17  Set to 1 when there is error in index capturing. This will not set 
+emergency error bit.  
+Homing Direction Bit  18  Set to 1 When homing direction is positive. Reset to zero when 
+homing is completed.  
+System OK Bit  19  Toggle every after 1 Sec. to indicate that processor is working.  
+Short Circuit Fault  20  Not Implemented, May be 0 or 1.  
+Peak Current Fault  21  Set to 1 when short circuit condition.  
+RMS Over Current fault  22  Set to 1 when drive RMS current rating exceeded.  
+Over Temperature Fault  23  Set to 1 when junction temperature goes beyond specified value.  
+DC Buss Over Voltage Fault  24  Set to 1 when DC buss goes beyond set value (410 VDC)  
+DC Buss Under voltage Fault  25  Set to 1 when DC buss goes beyond set value (220 VDC)  
+Emergency Stop Pressed  26  Set to 1 when emergency stop occurred.  
+Drive Disabled  27  Set to 1 when drive is in disabled condition  
+Lock Rotor Fault  28  Set to 1 when phase current goes high instantaneously.  
+Reserved  29 to 31  Reserved for future use.  
+Drive Status Bit Definitions 
+ 
+ 
+The encoding of various CAN Status bits are given in following table.  
+Name of fault  Bit(s)  Description  
+Short Circuit Bit  0  Set to 1 when short circuit is occurred at output or supply 
+side.  
+System OK Bit  1  Toggle every after 1 sec.  
+Warning Level Flag  2  Set to 1 when Tx or Rx error counter has reached the 
+warning level of 96.  
+Error Passive Flag  3  Set to 1 when CAN module entered in error passive mode.  
+Bus Off Flag  
+4  
+Set to 1 when CAN module Transmit Error Counter reached 
+limit of 256. While in bus‐off state no message can be 
+transmitted or received.  
+Acknowledge Error Flag  5  Set to 1 when CAN module did not receive an acknowledge.  
+Stuff Error Flag  6  Set to 1 when stuff bit rule was violated.  
+CRC Error Flag  7  Set to 1 when CAN module receives wrong CRC.  
+Stuck at Dominant Error 
+Flag  8  
+Set to 1 when CAN module did not detect a recessive bit. 
+This bit is always 1 after software or hardware reset or a 
+bus‐off condition  
+Bit Error Flag  
+9  
+Set to 1 when received bit does not match with transmitted 
+bit outside arbitration field; or during transmission of a 
+arbitration field, a dominant bit was sent but recessive bit 
+was received.  
+
+--- PAGE 15 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 15 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+Form Error Flag  10  Set to 1when one or more of the fixed‐ form bit fields had 
+the wrong level on the bus.  
+Reserved  11 to 31  Reserved for future use.  
+Drive CAN Module Error Status Register Bit Definitions 
+ 
+Mailbox 2 = Actual Position AX_1  And  Actual Position AX_1   
+ 
+• Message ID – 200|CAN NODE   
+Data -> D0 to D3 – Actual Position AX_1, D4 to D7 – Actual Position AX_2. 
+1. ** Actual Position AX_1** is encoded using: 
+   - Bytes: `D2`, `D3`, `D0`, `D1` (in that order) 
+ 
+2. ** Actual Position AX_2** is encoded using: 
+   - Bytes: `D6`, `D7`, `D4`, `D5` (in that order) 
+   - Forms a 32-bit **signed** integer (2's complement) 
+ 
+ 
+Formulas for converting counts into mm & deg 
+• POS_FACTOR = (Motor_PPR * 4) / Dist_Per_Rev ; 
+ 
+➢ Position : -  counts to mm 
+o Position  =  counts / POS_FACTOR 
+ 
+➢ Position: -  counts to deg 
+o DEG = (Counts % (360 / POS_FACTOR))/ POS_FACTOR. 
+o If(DEG< 0) = 360 + DEG; 
+ 
+Mailbox 4 = fault status of both axis 
+ 
+• Message ID – 400|CAN NODE   
+Data -> D0 to D3 – Drive status AX_1, D4 to D7 Drive status AX_2. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 16 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 16 of 28 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+ 
+g. Sample Code  
+void CAN_Transmit_Data_Frame(uint16_t Node_ID, uint16_t Cmd, uint16_t Data1, uint16_t Data2) 
+{ 
+    uint32_t wdatah; 
+    uint32_t wdatal; 
+    uint32_t l =0; 
+ 
+    uint8_t temph; 
+    uint8_t templ; 
+    templ = (uint8_t) Cmd; 
+    temph = (uint8_t) (Cmd >> 8); 
+    Cmd = templ; 
+    Cmd = Cmd << 8; 
+    Cmd = Cmd | temph; 
+ 
+    templ = (uint8_t) Data1; 
+    temph = (uint8_t) (Data1 >> 8); 
+    Data1 = templ; 
+    Data1 = Data1 << 8; 
+    Data1 = Data1 | temph; 
+ 
+    templ = (uint8_t) Data2; 
+    temph = (uint8_t) (Data2 >> 8); 
+    Data2 = templ; 
+    Data2 = Data2 << 8; 
+    Data2 = Data2 | temph; 
+ 
+    wdatah = Data2;                               // /change has been done to match MSB to LSB frame format  
+    wdatah = wdatah << 16; 
+    wdatah = wdatah & 0xFFFF0000; 
+    wdatah = wdatah | Data2; 
+ 
+    wdatal = Cmd ; 
+    wdatal = wdatal << 16; 
+    wdatal = wdatal & 0xFFFF0000; 
+    wdatal = wdatal | Data1; 
+ 
+ 
+    CAN_write(mycan,&wdatah,&wdatal,Node_ID,2); 
+    for (l=0;l<6000;l++) 
+    { 
+       ; 
+    } 
+ 
+} 
+  

@@ -1,0 +1,488 @@
+{
+  "source": "existing_source\\DRIVE_LCU_WCS_MQTT\\modbus_functions.c",
+  "sha256": "d308690ed843f215ea4dd51fa0b0458b1176f8e4bfb5671c15a9c3504d77694a",
+  "method": "Unmodified non-Windows C serializer bodies; submit_request_sync replaced with local stdout capture, no sockets.",
+  "vectors": [
+    {
+      "name": "FC03@148",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 148,
+        "count": 2,
+        "values": []
+      },
+      "hex": "01030094000285e7"
+    },
+    {
+      "name": "FC03@282",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 282,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0103011a0002e430"
+    },
+    {
+      "name": "FC03@284",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 284,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0103011c00020431"
+    },
+    {
+      "name": "FC03@314",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 314,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0103013a0002e5fa"
+    },
+    {
+      "name": "FC03@316",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 316,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0103013c000205fb"
+    },
+    {
+      "name": "FC03@318",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 318,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0103013e0002a43b"
+    },
+    {
+      "name": "FC03@782",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 782,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0103030e0002a58c"
+    },
+    {
+      "name": "FC03@814",
+      "request": {
+        "unit": 1,
+        "function": 3,
+        "address": 814,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0103032e0002a446"
+    },
+    {
+      "name": "FC04@350",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 350,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0104015e000211e5"
+    },
+    {
+      "name": "FC04@408",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 408,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010401980002f1d8"
+    },
+    {
+      "name": "FC04@410",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 410,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0104019a00025018"
+    },
+    {
+      "name": "FC04@412",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 412,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0104019c0002b019"
+    },
+    {
+      "name": "FC04@414",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 414,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0104019e000211d9"
+    },
+    {
+      "name": "FC04@416",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 416,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010401a000027015"
+    },
+    {
+      "name": "FC04@418",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 418,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010401a20002d1d5"
+    },
+    {
+      "name": "FC04@420",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 420,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010401a4000231d4"
+    },
+    {
+      "name": "FC04@422",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 422,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010401a600029014"
+    },
+    {
+      "name": "FC04@424",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 424,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010401a80002f1d7"
+    },
+    {
+      "name": "FC04@426",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 426,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010401aa00025017"
+    },
+    {
+      "name": "FC04@914",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 914,
+        "count": 2,
+        "values": []
+      },
+      "hex": "010403920002d062"
+    },
+    {
+      "name": "FC04@924",
+      "request": {
+        "unit": 1,
+        "function": 4,
+        "address": 924,
+        "count": 2,
+        "values": []
+      },
+      "hex": "0104039c0002b1a1"
+    },
+    {
+      "name": "FC06@439",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 439,
+        "count": 1,
+        "values": [
+          6144
+        ]
+      },
+      "hex": "010601b718003210"
+    },
+    {
+      "name": "FC06@445",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 445,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601bd00035813"
+    },
+    {
+      "name": "FC06@446",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 446,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601be0003a813"
+    },
+    {
+      "name": "FC06@447",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 447,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601bf0003f9d3"
+    },
+    {
+      "name": "FC06@448",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 448,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601c00003c80b"
+    },
+    {
+      "name": "FC06@449",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 449,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601c1000399cb"
+    },
+    {
+      "name": "FC06@451",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 451,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601c30003380b"
+    },
+    {
+      "name": "FC06@452",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 452,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601c4000389ca"
+    },
+    {
+      "name": "FC06@453",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 453,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601c50003d80a"
+    },
+    {
+      "name": "FC06@454",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 454,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601c60003280a"
+    },
+    {
+      "name": "FC06@455",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 455,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601c7000379ca"
+    },
+    {
+      "name": "FC06@458",
+      "request": {
+        "unit": 1,
+        "function": 6,
+        "address": 458,
+        "count": 1,
+        "values": [
+          3
+        ]
+      },
+      "hex": "010601ca0003e809"
+    },
+    {
+      "name": "FC10@314",
+      "request": {
+        "unit": 1,
+        "function": 16,
+        "address": 314,
+        "count": 2,
+        "values": [
+          64536,
+          65535
+        ]
+      },
+      "hex": "0110013a000204fc18ffffccb3"
+    },
+    {
+      "name": "FC10@814",
+      "request": {
+        "unit": 1,
+        "function": 16,
+        "address": 814,
+        "count": 2,
+        "values": [
+          1500,
+          0
+        ]
+      },
+      "hex": "0110032e00020405dc0000a5fd"
+    },
+    {
+      "name": "FC10@316",
+      "request": {
+        "unit": 1,
+        "function": 16,
+        "address": 316,
+        "count": 2,
+        "values": [
+          60536,
+          65535
+        ]
+      },
+      "hex": "0110013c000204ec78ffff4847"
+    },
+    {
+      "name": "FC10@318",
+      "request": {
+        "unit": 1,
+        "function": 16,
+        "address": 318,
+        "count": 2,
+        "values": [
+          0,
+          0
+        ]
+      },
+      "hex": "0110013e000204000000007ca7"
+    },
+    {
+      "name": "FC10@284",
+      "request": {
+        "unit": 1,
+        "function": 16,
+        "address": 284,
+        "count": 6,
+        "values": [
+          20,
+          0,
+          50,
+          0,
+          50,
+          0
+        ]
+      },
+      "hex": "0110011c00060c001400000032000000320000a072"
+    },
+    {
+      "name": "FC10@782",
+      "request": {
+        "unit": 1,
+        "function": 16,
+        "address": 782,
+        "count": 8,
+        "values": [
+          1000,
+          0,
+          20,
+          0,
+          50,
+          0,
+          50,
+          0
+        ]
+      },
+      "hex": "0110030e00081003e800000014000000320000003200001892"
+    }
+  ]
+}

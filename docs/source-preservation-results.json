@@ -1,0 +1,12 @@
+{
+  "extracted_files_verified": 140,
+  "archive_bytes": 6711503,
+  "archive_sha256": "069d69f72651d467eb54341090e8201b0041ae6e1890e66e72ea92d3fa68f635",
+  "result": "EXTRACTED_SOURCE_HASHES_PASS; INPUT_ARCHIVE_LOG_INVENTORY_CHANGED",
+  "initial_archive_bytes": 608704202,
+  "initial_entries": 224,
+  "current_entries": 196,
+  "removed_log_entries": 28,
+  "retained_entries_changed": 0,
+  "archive_change_cause": "UNKNOWN; no implementation command wrote to the input ZIP"
+}

@@ -1,0 +1,95 @@
+{
+  "GENERAL": [
+    "simulator_name",
+    "log_level",
+    "auto_start",
+    "gui_refresh_hz"
+  ],
+  "NETWORK": [
+    "adapter_name",
+    "local_ip",
+    "local_port",
+    "peer_ip",
+    "peer_port",
+    "protocol",
+    "socket_timeout_ms",
+    "freshness_timeout_ms",
+    "max_pending"
+  ],
+  "CAN": [
+    "enabled",
+    "local_ip",
+    "local_port",
+    "peer_ip",
+    "peer_port",
+    "freshness_timeout_ms"
+  ],
+  "PROTOCOL": [
+    "unit_id",
+    "degree_move_register"
+  ],
+  "SIMULATION": [
+    "enabled",
+    "update_rate_hz",
+    "simulation_speed",
+    "response_delay_ms",
+    "angular_velocity_deg_s",
+    "angular_accel_deg_s2",
+    "angular_decel_deg_s2",
+    "linear_velocity_mm_s",
+    "linear_accel_mm_s2",
+    "linear_decel_mm_s2",
+    "max_linear_velocity_mm_s",
+    "max_linear_accel_mm_s2",
+    "max_linear_decel_mm_s2",
+    "linear_min_mm",
+    "linear_max_mm",
+    "initial_linear_mm",
+    "initial_velocity",
+    "random_seed"
+  ],
+  "TILT": [
+    "initial_position_deg",
+    "min_position_deg",
+    "max_position_deg"
+  ],
+  "PAN": [
+    "initial_position_deg",
+    "min_position_deg",
+    "max_position_deg"
+  ],
+  "TELEMETRY": [
+    "enabled",
+    "update_rate_hz",
+    "quantization_deg",
+    "quantization_mm",
+    "dcbus_volts",
+    "current_amps",
+    "rpm_raw",
+    "abs_count_raw",
+    "version_raw",
+    "revision_raw",
+    "release_date_raw",
+    "probe_raw"
+  ],
+  "FAULT_INJECTION": [
+    "enabled",
+    "packet_loss_percent",
+    "latency_ms",
+    "noise_enabled",
+    "noise_std_deg",
+    "communication_timeout",
+    "corrupt_crc",
+    "invalid_length",
+    "encoder_freeze"
+  ],
+  "LOGGING": [
+    "log_directory",
+    "save_packet_log",
+    "save_telemetry",
+    "max_bytes",
+    "backup_count",
+    "packet_history",
+    "plot_history"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "arguments": [
+      "-m",
+      "drive_simulator.main",
+      "--headless",
+      "--duration",
+      ".2"
+    ],
+    "exit_code": 0,
+    "stdout": "SIL listening on ('127.0.0.1', 53011); peer ('127.0.0.1', 53010)\n",
+    "stderr": ""
+  },
+  {
+    "arguments": [
+      "-m",
+      "drive_simulator.main",
+      "--smoke-test"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

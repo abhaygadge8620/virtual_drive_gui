@@ -1,0 +1,49 @@
+{
+  "local_adapter": {
+    "name": "Ethernet",
+    "ipv4": "169.254.214.170",
+    "netmask": "255.255.0.0",
+    "index": 14,
+    "is_up": true,
+    "description": "Microsoft KM-TEST Loopback Adapter"
+  },
+  "peer_adapter": {
+    "name": "Ethernet",
+    "ipv4": "169.254.214.171",
+    "netmask": "255.255.0.0",
+    "index": 14,
+    "is_up": true,
+    "description": "Microsoft KM-TEST Loopback Adapter"
+  },
+  "local_endpoint": [
+    "169.254.214.170",
+    57494
+  ],
+  "peer_endpoint": [
+    "169.254.214.171",
+    57495
+  ],
+  "statistics": {
+    "received": 11,
+    "transmitted": 11,
+    "invalid": 0,
+    "rejected": 0,
+    "dropped": 0,
+    "source_rejected": 0,
+    "socket_errors": 0,
+    "processing_count": 11,
+    "processing_seconds": 0.003016500000740052,
+    "last_rx": 1795430108.485465,
+    "last_tx": 1795430108.485465,
+    "last_valid_rx": 1795430108.485465,
+    "last_peer": "169.254.214.171:57495",
+    "error": "",
+    "state": "Listening",
+    "pending": 0,
+    "thread_alive": true,
+    "average_processing_ms": 0.2742272727945502,
+    "peer_fresh": true
+  },
+  "result": "PASS",
+  "scope": "Both endpoints on one local KM-TEST virtual interface; no physical NIC traffic"
+}

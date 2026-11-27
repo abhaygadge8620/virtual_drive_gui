@@ -1,0 +1,2205 @@
+[
+  {
+    "file": ".vscode\\c_cpp_properties.json",
+    "lines": 18,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": ".vscode\\launch.json",
+    "lines": 24,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": ".vscode\\settings.json",
+    "lines": 59,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "ack_builder.c",
+    "lines": 299,
+    "functions": [
+      "add_axis_state",
+      "append_axis_state_json",
+      "append_feedback_axis_json",
+      "append_feedback_state_json",
+      "append_lock_axis_json",
+      "append_lock_status_json",
+      "add_lock_axis_state",
+      "add_lock_status_object",
+      "build_ack_json",
+      "build_ack_json_ex"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "ack_builder.h",
+    "lines": 75,
+    "functions": [
+      "build_ack_json",
+      "build_ack_json_ex"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "advantech_usb5830_driver.c",
+    "lines": 243,
+    "functions": [
+      "utf8_to_wchar",
+      "wchar_to_utf8",
+      "adv_usb5830_init",
+      "adv_usb5830_dispose",
+      "adv_usb5830_read_di_u16",
+      "adv_usb5830_write_do_u16"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "advantech_usb5830_driver.h",
+    "lines": 72,
+    "functions": [
+      "adv_usb5830_init",
+      "adv_usb5830_dispose",
+      "adv_usb5830_read_di_u16",
+      "adv_usb5830_write_do_u16"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "app_health.c",
+    "lines": 59,
+    "functions": [
+      "Task_Send_AppHealth"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "app_health.h",
+    "lines": 38,
+    "functions": [
+      "Task_Send_AppHealth"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "axis_helper.h",
+    "lines": 94,
+    "functions": [
+      "AxisDirInverted",
+      "AxisLogicalToDriveValue",
+      "AxisDriveToLogicalValue",
+      "AxisDriveToLogicalI16",
+      "AxisDriveToLogicalI32"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "bdaqctrl.h",
+    "lines": 7416,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "camera_profiles.yaml",
+    "lines": 183,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "can_protocol.c",
+    "lines": 88,
+    "functions": [
+      "can_telem_id_u32",
+      "decode_u16_be",
+      "can_protocol_decode_frame"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "can_protocol.h",
+    "lines": 39,
+    "functions": [
+      "can_protocol_decode_frame"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "can_telemetry_provider.c",
+    "lines": 299,
+    "functions": [
+      "can_telemetry_provider_start",
+      "can_telemetry_provider_stop",
+      "can_telemetry_provider_is_running",
+      "can_telemetry_provider_get_snapshot",
+      "can_telemetry_provider_get_angle_only",
+      "can_telemetry_provider_is_fresh",
+      "can_telemetry_provider_get_status",
+      "axis_snapshot_is_fresh_locked",
+      "can_telemetry_apply_signal",
+      "can_telemetry_on_frame",
+      "can_telemetry_thread",
+      "can_telemetry_provider_start",
+      "can_telemetry_provider_stop",
+      "can_telemetry_provider_is_running",
+      "snapshot_to_drive_snapshot",
+      "can_telemetry_provider_get_snapshot",
+      "can_telemetry_provider_get_angle_only",
+      "can_telemetry_provider_is_fresh",
+      "can_telemetry_provider_get_status"
+    ],
+    "transport_keywords": [
+      "pthread_create",
+      "pthread_join",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock",
+      "pthread_t"
+    ]
+  },
+  {
+    "file": "can_telemetry_provider.h",
+    "lines": 45,
+    "functions": [
+      "can_telemetry_provider_start",
+      "can_telemetry_provider_stop",
+      "can_telemetry_provider_is_running",
+      "can_telemetry_provider_get_snapshot",
+      "can_telemetry_provider_get_angle_only",
+      "can_telemetry_provider_is_fresh",
+      "can_telemetry_provider_get_status"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "can_transport.c",
+    "lines": 196,
+    "functions": [
+      "can_transport_open",
+      "can_transport_close",
+      "can_transport_poll",
+      "can_transport_now_ms",
+      "can_transport_now_ms",
+      "can_transport_open",
+      "can_transport_close",
+      "dispatch_socket",
+      "can_transport_poll"
+    ],
+    "transport_keywords": [
+      "bind",
+      "socket"
+    ]
+  },
+  {
+    "file": "can_transport.h",
+    "lines": 43,
+    "functions": [
+      "can_transport_open",
+      "can_transport_close",
+      "can_transport_poll",
+      "can_transport_now_ms"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "cJSON.c",
+    "lines": 3191,
+    "functions": [
+      "case_insensitive_strcmp",
+      "update_offset",
+      "suffix_object",
+      "skip_oneline_comment",
+      "skip_multiline_comment",
+      "minify_string"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "cJSON.h",
+    "lines": 306,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "cmd_queue.c",
+    "lines": 199,
+    "functions": [
+      "timespec_add_ms",
+      "cmd_queue_init",
+      "cmd_queue_destroy",
+      "cmd_queue_try_push",
+      "cmd_queue_pop_wait",
+      "cmd_queue_take_superseded",
+      "cmd_queue_get_status",
+      "cmd_queue_notify"
+    ],
+    "transport_keywords": [
+      "pthread_cond_destroy",
+      "pthread_cond_init",
+      "pthread_cond_signal",
+      "pthread_cond_timedwait",
+      "pthread_cond_wait",
+      "pthread_mutex_destroy",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "cmd_queue.h",
+    "lines": 97,
+    "functions": [
+      "cmd_queue_init",
+      "cmd_queue_destroy",
+      "cmd_queue_try_push",
+      "cmd_queue_pop_wait",
+      "cmd_queue_take_superseded",
+      "cmd_queue_notify",
+      "cmd_queue_get_status"
+    ],
+    "transport_keywords": [
+      "pthread_cond_t",
+      "pthread_mutex_t"
+    ]
+  },
+  {
+    "file": "command_handler.c",
+    "lines": 67,
+    "functions": [
+      "Receive_Command_From_WCS"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "command_handler.h",
+    "lines": 36,
+    "functions": [
+      "Receive_Command_From_WCS"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "command_parser.c",
+    "lines": 810,
+    "functions": [
+      "str_ieq",
+      "is_motion_command_name",
+      "parse_motion_fields",
+      "axis_motion_has_fields",
+      "motion_fields_have_zero_velocity_or_accel",
+      "command_has_zero_velocity_or_accel",
+      "command_has_shared_motion_fields",
+      "parse_u16_json",
+      "parse_u64_json",
+      "parse_identifier_json",
+      "parse_optional_u64_field",
+      "parse_optional_identifier_field",
+      "parse_optional_u64_aliases",
+      "parse_boolish_json",
+      "set_reason",
+      "Parse_Command_JSON",
+      "ParsedCommand_NormalizeForAxis"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "command_parser.h",
+    "lines": 220,
+    "functions": [
+      "Parse_Command_JSON",
+      "ParsedCommand_NormalizeForAxis"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "command_timing.c",
+    "lines": 243,
+    "functions": [
+      "copy_small_string",
+      "command_timing_reset",
+      "command_timing_bind_active",
+      "command_timing_unbind_active",
+      "command_timing_note_drive_wire_tx",
+      "command_timing_note_drive_wire_rx",
+      "command_timing_note_feedback_snapshot",
+      "command_timing_note_upstream_enqueue",
+      "command_timing_note_upstream_dequeue",
+      "command_timing_note_upstream_tx",
+      "command_timing_has_any",
+      "command_timing_append_json",
+      "command_timing_add_cjson"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "command_timing.h",
+    "lines": 67,
+    "functions": [
+      "command_timing_reset",
+      "command_timing_bind_active",
+      "command_timing_unbind_active",
+      "command_timing_note_drive_wire_tx",
+      "command_timing_note_drive_wire_rx",
+      "command_timing_note_feedback_snapshot",
+      "command_timing_note_upstream_enqueue",
+      "command_timing_note_upstream_dequeue",
+      "command_timing_note_upstream_tx",
+      "command_timing_has_any",
+      "command_timing_append_json",
+      "command_timing_add_cjson"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "compatibility.h",
+    "lines": 37,
+    "functions": [
+      "kbhit"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "config - Copy.ini",
+    "lines": 90,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "config.ini",
+    "lines": 305,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "config.ini.save",
+    "lines": 199,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "coordinate_convention.yaml",
+    "lines": 65,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "cppcheck_compat.h",
+    "lines": 34,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "create_virtual_interfaces_dev.sh",
+    "lines": 157,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "create_virtual_interfaces_dev_v2.sh",
+    "lines": 233,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "DemoDevice.xml",
+    "lines": 989,
+    "functions": [],
+    "transport_keywords": [
+      "connect"
+    ]
+  },
+  {
+    "file": "digital_io_provider.c",
+    "lines": 102,
+    "functions": [
+      "digital_io_provider_init_from_config",
+      "digital_io_provider_shutdown",
+      "digital_io_provider_is_connected",
+      "digital_io_provider_read_di_all",
+      "digital_io_provider_read_di_bit",
+      "digital_io_provider_read_do_all",
+      "digital_io_provider_read_do_bit",
+      "digital_io_provider_get_last_sample_timestamp_us",
+      "digital_io_provider_write_do_bit",
+      "digital_io_provider_write_do_mask"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "digital_io_provider.h",
+    "lines": 85,
+    "functions": [
+      "digital_io_provider_init_from_config",
+      "digital_io_provider_shutdown",
+      "digital_io_provider_is_connected",
+      "digital_io_provider_read_di_all",
+      "digital_io_provider_read_di_bit",
+      "digital_io_provider_read_do_all",
+      "digital_io_provider_read_do_bit",
+      "digital_io_provider_get_last_sample_timestamp_us",
+      "digital_io_provider_write_do_bit",
+      "digital_io_provider_write_do_mask"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "dio_multicast_client.c",
+    "lines": 862,
+    "functions": [
+      "dio_multicast_client_start",
+      "dio_multicast_client_stop",
+      "dio_multicast_client_is_running",
+      "dio_multicast_client_is_connected",
+      "dio_multicast_client_read_di_all",
+      "dio_multicast_client_read_di_bit",
+      "dio_multicast_client_read_do_all",
+      "dio_multicast_client_read_do_bit",
+      "dio_multicast_client_get_last_sample_timestamp_us",
+      "dio_multicast_client_write_do_mask",
+      "dio_multicast_client_write_do_bit",
+      "monotonic_ms",
+      "iface_ipv4_addr",
+      "set_nonblocking",
+      "parse_group_addr",
+      "apply_di_inversion",
+      "apply_do_inversion",
+      "channel_valid",
+      "bit_read",
+      "bool_from_item",
+      "u16_from_item",
+      "u64_from_item",
+      "state_is_stale_locked",
+      "log_read_unavailable_locked",
+      "telemetry_ready_locked",
+      "open_tx_socket",
+      "open_rx_socket",
+      "parse_json_payload",
+      "poll_once",
+      "dio_rx_thread",
+      "send_json_payload",
+      "dio_multicast_client_start",
+      "dio_multicast_client_stop",
+      "dio_multicast_client_is_running",
+      "dio_multicast_client_is_connected",
+      "dio_multicast_client_read_di_all",
+      "dio_multicast_client_read_di_bit",
+      "dio_multicast_client_read_do_all",
+      "dio_multicast_client_read_do_bit",
+      "dio_multicast_client_get_last_sample_timestamp_us",
+      "dio_multicast_client_write_do_mask",
+      "dio_multicast_client_write_do_bit"
+    ],
+    "transport_keywords": [
+      "bind",
+      "pthread_create",
+      "pthread_join",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock",
+      "pthread_t",
+      "recvfrom",
+      "sendto",
+      "socket"
+    ]
+  },
+  {
+    "file": "dio_multicast_client.h",
+    "lines": 44,
+    "functions": [
+      "dio_multicast_client_start",
+      "dio_multicast_client_stop",
+      "dio_multicast_client_is_running",
+      "dio_multicast_client_is_connected",
+      "dio_multicast_client_read_di_all",
+      "dio_multicast_client_read_di_bit",
+      "dio_multicast_client_read_do_all",
+      "dio_multicast_client_read_do_bit",
+      "dio_multicast_client_get_last_sample_timestamp_us",
+      "dio_multicast_client_write_do_mask",
+      "dio_multicast_client_write_do_bit"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "disable_ipv6_virtual_interfaces.patch",
+    "lines": 52,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_can.c",
+    "lines": 1627,
+    "functions": [
+      "drive_can_feedback_stale_ms",
+      "drive_can_reset_motion_state_locked",
+      "drive_can_reset_all_motion_state_locked",
+      "drive_can_tracker_rate_limit_for_axis",
+      "drive_can_tracker_profile_for_axis",
+      "drive_can_now_ms",
+      "drive_can_invalidate_cache_locked",
+      "drive_can_close_locked",
+      "drive_can_connect_locked",
+      "drive_can_decode_reordered_i32",
+      "drive_can_decode_axis1_counts",
+      "drive_can_decode_axis2_counts",
+      "drive_can_counts_to_deg_signed",
+      "drive_can_counts_to_deg_wrapped",
+      "drive_can_counts_to_centi_deg_signed",
+      "drive_can_send_rtr_locked",
+      "drive_can_axis_to_wire",
+      "drive_can_round_to_i32",
+      "drive_can_deg_to_centi_deg_checked",
+      "drive_can_ensure_connected_locked",
+      "drive_can_transmit_frame_locked",
+      "drive_can_build_move_to_deg_payload",
+      "drive_can_convert_command41_velocity_word",
+      "drive_can_convert_command41_accel_decel_word",
+      "drive_can_build_velocity_accel_decel_payload",
+      "drive_can_send_basic_frame_locked",
+      "drive_can_send_move_to_deg_frame_locked",
+      "drive_can_send_velocity_accel_decel_frame_locked",
+      "drive_can_send_basic_command",
+      "drive_can_send_velocity_profile",
+      "drive_can_receive_positions_locked",
+      "drive_can_update_snapshot_locked",
+      "drive_can_log_fetch_locked",
+      "drive_can_fetch_positions_locked",
+      "drive_can_is_enabled",
+      "drive_can_is_connected",
+      "drive_can_has_valid_snapshot",
+      "drive_can_thread_main",
+      "drive_can_shutdown",
+      "drive_can_read_angle_feedback",
+      "drive_can_try_get_feedback_deg_locked",
+      "drive_can_feedback_is_fresh_locked",
+      "drive_can_reset_motion_state_locked",
+      "drive_can_reset_all_motion_state_locked",
+      "drive_can_reset_motion_state",
+      "drive_can_limit_tracking_target_locked",
+      "drive_can_send_halt",
+      "drive_can_send_estop",
+      "drive_can_send_reset",
+      "drive_can_send_reset_can_registers",
+      "drive_can_should_log_tracker_decision_locked",
+      "drive_can_log_move_decision_locked",
+      "drive_can_prepare_move_to_deg_locked",
+      "drive_can_send_move_to_deg",
+      "drive_can_is_enabled",
+      "drive_can_is_connected",
+      "drive_can_has_valid_snapshot",
+      "drive_can_thread_main",
+      "drive_can_shutdown",
+      "drive_can_read_angle_feedback",
+      "drive_can_send_halt",
+      "drive_can_send_estop",
+      "drive_can_send_reset",
+      "drive_can_send_reset_can_registers",
+      "drive_can_send_velocity_profile",
+      "drive_can_reset_motion_state",
+      "drive_can_send_move_to_deg"
+    ],
+    "transport_keywords": [
+      "VCI_CAN_OBJ",
+      "VCI_ClearBuffer",
+      "VCI_CloseDevice",
+      "VCI_INIT_CONFIG",
+      "VCI_InitCAN",
+      "VCI_OpenDevice",
+      "VCI_Receive",
+      "VCI_ResetCAN",
+      "VCI_StartCAN",
+      "VCI_Transmit",
+      "connect",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "drive_can.h",
+    "lines": 22,
+    "functions": [
+      "drive_can_is_enabled",
+      "drive_can_is_connected",
+      "drive_can_has_valid_snapshot",
+      "drive_can_thread_main",
+      "drive_can_shutdown",
+      "drive_can_read_angle_feedback",
+      "drive_can_send_halt",
+      "drive_can_send_estop",
+      "drive_can_send_reset",
+      "drive_can_send_reset_can_registers",
+      "drive_can_send_velocity_profile",
+      "drive_can_reset_motion_state",
+      "drive_can_send_move_to_deg"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_cmd_state.c",
+    "lines": 387,
+    "functions": [
+      "normalize_axis",
+      "drive_cmd_state_init",
+      "drive_cmd_state_destroy",
+      "drive_cmd_state_is_motion_command",
+      "drive_cmd_state_peek_pending",
+      "motion_take_if_pending",
+      "motion_take_if_pending_with_priority",
+      "drive_cmd_state_take_axis",
+      "drive_cmd_state_take_axis_high_priority",
+      "drive_cmd_state_take_next",
+      "drive_cmd_state_take_next_high_priority",
+      "drive_cmd_state_mark_applied",
+      "drive_cmd_state_get_status",
+      "drive_cmd_state_get_axis_status"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_destroy",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "drive_cmd_state.h",
+    "lines": 120,
+    "functions": [
+      "drive_cmd_state_init",
+      "drive_cmd_state_destroy",
+      "drive_cmd_state_is_motion_command",
+      "drive_cmd_state_peek_pending",
+      "drive_cmd_state_take_axis",
+      "drive_cmd_state_take_axis_high_priority",
+      "drive_cmd_state_take_next",
+      "drive_cmd_state_take_next_high_priority",
+      "drive_cmd_state_mark_applied",
+      "drive_cmd_state_get_status",
+      "drive_cmd_state_get_axis_status"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_t"
+    ]
+  },
+  {
+    "file": "drive_command.c",
+    "lines": 321,
+    "functions": [
+      "WriteSolenoidCommand",
+      "GetSolenoidReg",
+      "WriteCommandWithRetryOption",
+      "CMD_Enable",
+      "CMD_Disable",
+      "CMD_Reset",
+      "CMD_ResetCanRegisters",
+      "CMD_Halt",
+      "CMD_EStop",
+      "CMD_PositionMove",
+      "CMD_PositionMove_Deg",
+      "CMD_HomeMove",
+      "CMD_VelocityFwd",
+      "CMD_VelocityRev",
+      "CMD_Solenoid",
+      "CMD_Solenoid_Set",
+      "GetSolenoidReg",
+      "WriteSolenoidCommand"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_command.h",
+    "lines": 104,
+    "functions": [
+      "CMD_Enable",
+      "CMD_Disable",
+      "CMD_Reset",
+      "CMD_ResetCanRegisters",
+      "CMD_Halt",
+      "CMD_EStop",
+      "CMD_PositionMove",
+      "CMD_PositionMove_Deg",
+      "CMD_HomeMove",
+      "CMD_VelocityFwd",
+      "CMD_VelocityRev",
+      "CMD_Solenoid",
+      "CMD_Solenoid_Set"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_dynamics.yaml",
+    "lines": 176,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_executor.c",
+    "lines": 471,
+    "functions": [
+      "float_to_reg",
+      "cache_invalidate_axis",
+      "cache_store_params",
+      "cache_load_params",
+      "cache_params_match",
+      "maybe_set_velocity",
+      "maybe_set_acceleration",
+      "maybe_set_deceleration",
+      "validate_effective_motion_params",
+      "resolve_move_deg_motion_params",
+      "prepare_move_on_axis",
+      "prepare_move_deg_on_axis",
+      "execute_on_axis",
+      "axis_is",
+      "drive_execute_parsed_command"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_executor.h",
+    "lines": 40,
+    "functions": [
+      "drive_execute_parsed_command"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_feedback.c",
+    "lines": 1325,
+    "functions": [
+      "now_ms",
+      "modbus_read_input_regs_u16",
+      "read_snapshot_reg_u16",
+      "read_io_status_primary",
+      "io_bit_mask_u8",
+      "limit_mask_for_axis",
+      "snapshot_cache_stale_ms",
+      "snapshot_cache_merge_angle",
+      "refresh_can_alignment_if_due",
+      "try_read_can_aligned_angle",
+      "next_feedback_sample_sequence",
+      "snapshot_attach_active_command_metadata",
+      "extract_reg16_from_resp",
+      "GetAngleFeedbackRegister",
+      "AngleFeedbackRegisterUsesUnsignedDegRaw",
+      "AngleFeedbackRegisterCanUseCanMailbox",
+      "AngleFeedbackPrimaryCan",
+      "NormalizeUnsignedDegCentiToSigned",
+      "DecodeAngleFeedbackLogicalValue",
+      "refresh_can_alignment_if_due",
+      "try_read_can_aligned_angle",
+      "read_snapshot_reg_u16",
+      "drive_fault_raw_is_system_ok",
+      "modbus_read_input_regs_u16",
+      "read_shared_io_status_cached",
+      "pack_dio_status_word",
+      "read_dio_status_word",
+      "log_io_source_mismatch",
+      "read_io_status_primary",
+      "read_status_word",
+      "read_status_word_cached",
+      "DriveFeedback_InvalidateCanAlignment",
+      "snapshot_cache_stale_ms",
+      "snapshot_cache_store",
+      "snapshot_cache_merge_angle",
+      "Read_LatestContinuousSnapshot",
+      "Read_DriveInfo_Block",
+      "Read_Version",
+      "Read_Revision",
+      "Read_ReleaseDate",
+      "Read_Actual_Absolute_Pos_MM",
+      "Read_Absolute_Position_Encoder_Deg_Raw",
+      "Read_Absolute_Position_Encoder_Deg",
+      "Read_Position_Deg_Raw",
+      "Read_Position_Deg",
+      "Read_Position_MM",
+      "Read_RPM",
+      "Read_ContinuousSnapshot",
+      "Read_AngleFeedbackOnly",
+      "Read_Current",
+      "Read_IO_Status",
+      "Read_SystemStatus",
+      "Read_DCBusVoltage",
+      "Read_FaultStatus",
+      "Decode_FaultStatus_Raw"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "drive_feedback.h",
+    "lines": 174,
+    "functions": [
+      "drive_feedback_decode_u16_scaled_100",
+      "drive_feedback_decode_i16_scaled_100",
+      "drive_feedback_decode_i16_raw",
+      "Read_DriveInfo_Block",
+      "Read_Version",
+      "Read_Revision",
+      "Read_ReleaseDate",
+      "Read_Actual_Absolute_Pos_MM",
+      "Read_Position_MM",
+      "Read_RPM",
+      "Read_ContinuousSnapshot",
+      "Read_LatestContinuousSnapshot",
+      "Read_AngleFeedbackOnly",
+      "DriveFeedback_InvalidateCanAlignment",
+      "Read_Current",
+      "Read_IO_Status",
+      "Read_SystemStatus",
+      "Read_DCBusVoltage",
+      "Read_FaultStatus",
+      "Decode_FaultStatus_Raw",
+      "Check_CurrentProtection"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_parameters.c",
+    "lines": 382,
+    "functions": [
+      "validate_motion_params",
+      "FloatToReg",
+      "WriteSignedScaledPair",
+      "Set_Position_Internal",
+      "Set_DegPosition_Internal",
+      "Normalize_DegPosition_Command",
+      "Clamp_DegPosition_Command",
+      "VerifyParameterWrite",
+      "Set_Position_Positive",
+      "Set_Position_Negative",
+      "Set_Velocity",
+      "Set_Acceleration",
+      "Set_Deceleration",
+      "Set_HomeOffset",
+      "Set_DegPosition_Positive",
+      "Set_DegPosition_Negative",
+      "Write_MotionProfile_Block",
+      "Write_MotionParams_Block"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_parameters.h",
+    "lines": 83,
+    "functions": [
+      "Set_Position_Positive",
+      "Set_Position_Negative",
+      "Set_Velocity",
+      "Set_Acceleration",
+      "Set_Deceleration",
+      "Set_HomeOffset",
+      "Normalize_DegPosition_Command",
+      "Clamp_DegPosition_Command",
+      "Set_DegPosition_Positive",
+      "Set_DegPosition_Negative",
+      "Write_MotionProfile_Block",
+      "Write_MotionParams_Block"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_predictor.c",
+    "lines": 110,
+    "functions": [
+      "axis_predictor_init",
+      "drive_predictor_init",
+      "axis_predictor_update",
+      "drive_predictor_update",
+      "axis_predictor_predict",
+      "drive_predictor_predict_pan",
+      "drive_predictor_predict_tilt"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_predictor.h",
+    "lines": 43,
+    "functions": [
+      "drive_predictor_init",
+      "drive_predictor_update",
+      "drive_predictor_predict_pan",
+      "drive_predictor_predict_tilt"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_simulator.py",
+    "lines": 15,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "drive_simulator_gui.py",
+    "lines": 1232,
+    "functions": [],
+    "transport_keywords": [
+      "bind",
+      "recvfrom",
+      "sendto",
+      "socket"
+    ]
+  },
+  {
+    "file": "drive_state.c",
+    "lines": 167,
+    "functions": [
+      "drive_state_init",
+      "drive_state_destroy",
+      "drive_state_apply_command",
+      "drive_state_snapshot",
+      "drive_state_sync_feedback"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_destroy",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "drive_state.h",
+    "lines": 98,
+    "functions": [
+      "drive_state_init",
+      "drive_state_destroy",
+      "drive_state_apply_command",
+      "drive_state_snapshot",
+      "drive_state_sync_feedback"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_t"
+    ]
+  },
+  {
+    "file": "heading_reference.yaml",
+    "lines": 52,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "heartbeat.c",
+    "lines": 67,
+    "functions": [
+      "Task_Send_Heartbeat"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "heartbeat.h",
+    "lines": 28,
+    "functions": [
+      "Task_Send_Heartbeat"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "imu_mounting.yaml",
+    "lines": 108,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "imu_multicast_receiver.c",
+    "lines": 410,
+    "functions": [
+      "imu_multicast_receiver_start",
+      "imu_multicast_receiver_stop",
+      "imu_multicast_receiver_is_running",
+      "now_ms",
+      "read_be_u16",
+      "read_be_u32",
+      "read_be_u64",
+      "parse_umc1_header",
+      "parse_number_array3",
+      "parse_number_array4",
+      "parse_sensor_timestamp",
+      "parse_payload_and_store",
+      "open_socket_and_join",
+      "imu_receiver_thread",
+      "imu_multicast_receiver_start",
+      "imu_multicast_receiver_stop",
+      "imu_multicast_receiver_is_running"
+    ],
+    "transport_keywords": [
+      "bind",
+      "pthread_create",
+      "pthread_join",
+      "pthread_t",
+      "socket"
+    ]
+  },
+  {
+    "file": "imu_multicast_receiver.h",
+    "lines": 18,
+    "functions": [
+      "imu_multicast_receiver_start",
+      "imu_multicast_receiver_stop",
+      "imu_multicast_receiver_is_running"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "imu_state.c",
+    "lines": 184,
+    "functions": [
+      "now_ms",
+      "update_common",
+      "imu_state_init",
+      "imu_state_shutdown",
+      "sequence_rejected_locked",
+      "imu_state_update_quaternion",
+      "imu_state_update_euler",
+      "imu_state_update_angular_rate",
+      "imu_state_note_packet_rejected",
+      "imu_state_get_snapshot"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_destroy",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "imu_state.h",
+    "lines": 53,
+    "functions": [
+      "imu_state_init",
+      "imu_state_shutdown",
+      "imu_state_update_quaternion",
+      "imu_state_update_euler",
+      "imu_state_update_angular_rate",
+      "imu_state_note_packet_rejected",
+      "imu_state_get_snapshot"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "ini.c",
+    "lines": 1098,
+    "functions": [
+      "trim_lr",
+      "strip_inline_comment",
+      "safe_strcpy",
+      "init_defaults",
+      "match",
+      "assign_int",
+      "assign_float",
+      "assign_str",
+      "parse_u16_mask",
+      "try_parse_indexed_key",
+      "invert_mask_set_bit",
+      "int_in_list",
+      "warn_if_unsupported_addr",
+      "ini_log_modbus_map_warnings",
+      "ini_load"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "ini.h",
+    "lines": 326,
+    "functions": [
+      "ini_load",
+      "ini_log_modbus_map_warnings"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "io_inversion.h",
+    "lines": 35,
+    "functions": [
+      "io_apply_di_inversion",
+      "io_apply_do_inversion"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "io_service.c",
+    "lines": 86,
+    "functions": [
+      "io_service_start",
+      "io_service_stop",
+      "io_service_is_running",
+      "io_service_is_connected",
+      "io_service_read_di_all",
+      "io_service_read_di_bit",
+      "io_service_read_do_all_cached",
+      "io_service_read_do_bit_cached",
+      "io_service_get_last_sample_timestamp_us",
+      "io_service_write_do_mask",
+      "io_service_write_do_bit"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "io_service.h",
+    "lines": 75,
+    "functions": [
+      "io_service_start",
+      "io_service_stop",
+      "io_service_is_running",
+      "io_service_is_connected",
+      "io_service_read_di_all",
+      "io_service_read_di_bit",
+      "io_service_read_do_all_cached",
+      "io_service_read_do_bit_cached",
+      "io_service_get_last_sample_timestamp_us",
+      "io_service_write_do_bit",
+      "io_service_write_do_mask"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "json_utils.c",
+    "lines": 97,
+    "functions": [
+      "json_appendf",
+      "json_append_escaped_string",
+      "json_append_u64_string"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "json_utils.h",
+    "lines": 19,
+    "functions": [
+      "json_appendf",
+      "json_append_escaped_string",
+      "json_append_u64_string"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "lcu-drive.service",
+    "lines": 21,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "lcu_comm.c",
+    "lines": 563,
+    "functions": [
+      "LCU_Comm_Init",
+      "LCU_Comm_Init_WithTimeout",
+      "LCU_Recv_Command",
+      "LCU_Comm_Close",
+      "endpoint_ip_configured",
+      "endpoint_matches_config",
+      "close_client_socket",
+      "LCU_Comm_Init",
+      "ensure_server_listening",
+      "LCU_Comm_Init_WithTimeout",
+      "try_extract_frame",
+      "LCU_Recv_Command",
+      "LCU_Comm_Close",
+      "LCU_Comm_GetLastFrameTimestamps"
+    ],
+    "transport_keywords": [
+      "accept",
+      "bind",
+      "listen",
+      "socket"
+    ]
+  },
+  {
+    "file": "lcu_comm.h",
+    "lines": 69,
+    "functions": [
+      "LCU_Comm_Init",
+      "LCU_Comm_Init_WithTimeout",
+      "LCU_Recv_Command",
+      "LCU_Comm_GetLastFrameTimestamps",
+      "LCU_Comm_Close"
+    ],
+    "transport_keywords": [
+      "accept",
+      "bind",
+      "listen",
+      "socket"
+    ]
+  },
+  {
+    "file": "lcu_multicast_structs.md",
+    "lines": 669,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "lcu_time.c",
+    "lines": 53,
+    "functions": [
+      "lcu_time_monotonic_us",
+      "lcu_time_utc_us"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "lcu_time.h",
+    "lines": 22,
+    "functions": [
+      "lcu_time_monotonic_us",
+      "lcu_time_utc_us",
+      "lcu_time_max_u64"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "lock_status.c",
+    "lines": 269,
+    "functions": [
+      "axis_lock_enabled",
+      "lock_status_snapshot_read",
+      "lock_status_axis_enabled",
+      "lock_status_note_simulated_command"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "lock_status.h",
+    "lines": 49,
+    "functions": [
+      "lock_status_snapshot_read",
+      "lock_status_axis_enabled",
+      "lock_status_note_simulated_command"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "logging.h",
+    "lines": 77,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "main.c",
+    "lines": 3747,
+    "functions": [
+      "GetTimeMs",
+      "scale_deg_to_i16x100",
+      "write_drive_limit_deg",
+      "sync_drive_axis_limits",
+      "drive_startup_sync_ready",
+      "run_drive_startup_sync_once",
+      "predictor_runtime_enabled",
+      "stabiliser_runtime_enabled",
+      "startup_sync_blocks_command",
+      "qdbg_inc_u64",
+      "qdbg_lat_update",
+      "rolling_latency_add",
+      "rolling_latency_avg_locked",
+      "rolling_latency_snapshot",
+      "append_latency_snapshot_json",
+      "publish_latency_telemetry",
+      "update_command_latency_metrics_from_trace",
+      "qdbg_period_ms",
+      "age_ms_or_zero",
+      "note_drive_useful_activity",
+      "drive_has_high_priority_motion_active",
+      "drive_has_motion_pending_or_in_progress",
+      "drive_conn_note_probe",
+      "drive_conn_note_state_change",
+      "drive_conn_log_diag",
+      "qdbg_maybe_log",
+      "live_status_motion_params_for_display",
+      "render_live_status",
+      "delta_ms",
+      "next_lcu_receive_sequence",
+      "next_local_diag_command_sequence",
+      "command_metadata_lock",
+      "command_metadata_unlock",
+      "command_metadata_read",
+      "command_metadata_read_active",
+      "command_effective_sequence",
+      "command_metadata_note_received",
+      "command_metadata_note_selected",
+      "command_metadata_note_transmitted",
+      "command_assign_receive_metadata",
+      "command_note_selected",
+      "command_note_transmitted",
+      "command_timing_note_feedback_pair",
+      "publish_ack",
+      "publish_drive_response",
+      "publish_json_traced",
+      "log_cmd_timing",
+      "publish_superseded_before_transmit",
+      "motion_diag_commit",
+      "log_motion_transmit_diag",
+      "handle_sigint",
+      "install_signal_handlers",
+      "publish_app_connection_log",
+      "transport_cfg_from_ini",
+      "monitor_cb",
+      "axis_reason",
+      "axis_list_from_cmd",
+      "command_can_run_independent_of_modbus",
+      "command_should_use_combined_can_dispatch",
+      "load_feedback_snapshot_for_publish",
+      "drive_state_sync_after_halt",
+      "publish_ack",
+      "publish_wcs_command_received",
+      "publish_drive_command",
+      "publish_drive_response",
+      "telemetry_seq_has_pending",
+      "telemetry_seq_note_command",
+      "telemetry_seq_take_step",
+      "telemetry_seq_restore_step",
+      "execute_telemetry_step",
+      "is_lock_interlock_motion_command",
+      "axis_lock_channels",
+      "lock_channel_valid",
+      "motion_allowed_by_lock_interlock",
+      "execute_motion_command",
+      "process_queued_command",
+      "wcs_thread",
+      "drive_thread",
+      "telemetry_thread",
+      "feedback_thread",
+      "telemetry_axis_mask",
+      "telemetry_burst_counter",
+      "telemetry_seq_has_pending",
+      "telemetry_seq_note_command",
+      "telemetry_seq_take_step",
+      "telemetry_seq_restore_step",
+      "execute_telemetry_step",
+      "transport_thread",
+      "main"
+    ],
+    "transport_keywords": [
+      "accept",
+      "listen",
+      "pthread_create",
+      "pthread_join",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock",
+      "pthread_t"
+    ]
+  },
+  {
+    "file": "makefile",
+    "lines": 197,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "modbus_functions.c",
+    "lines": 1596,
+    "functions": [
+      "MODBUS_CRC16_Calc",
+      "MODBUS_Init",
+      "MODBUS_Close",
+      "MODBUS_ReadHolding",
+      "MODBUS_ReadHoldingPriority",
+      "MODBUS_WriteHolding",
+      "MODBUS_WriteHoldingPriority",
+      "MODBUS_WriteHolding_NoRetry",
+      "MODBUS_ReadInput",
+      "MODBUS_ReadInputPriority",
+      "MODBUS_WriteSingle",
+      "MODBUS_WriteSinglePriority",
+      "MODBUS_WriteSingle_NoRetry",
+      "MODBUS_WriteMultiple",
+      "MODBUS_WriteMultiplePriority",
+      "MODBUS_CheckConnection",
+      "MODBUS_GetRetryStats",
+      "MODBUS_SetDebugLabel",
+      "MODBUS_ClearDebugLabel",
+      "now_ms",
+      "late_response_hold_ms_for_timeout",
+      "log_discarded_packet",
+      "MODBUS_CRC16_Calc",
+      "priority_index",
+      "modbus_expected_resp_len",
+      "create_modbus_socket",
+      "drain_stale_datagrams",
+      "complete_request",
+      "validate_response_source",
+      "same_response_source",
+      "response_func_matches",
+      "response_matches_request_shape",
+      "response_is_complete_for_request",
+      "coalesce_response_fragments",
+      "recover_late_response_for_request",
+      "process_request",
+      "queue_push_locked",
+      "modbus_worker_thread",
+      "ensure_worker_running",
+      "request_wait",
+      "submit_request_sync",
+      "cfg_cmd_timeout_ms",
+      "cfg_telem_timeout_ms",
+      "cfg_cmd_retries",
+      "cfg_telem_retries",
+      "read_registers_common",
+      "write_single_common",
+      "write_multi_common",
+      "MODBUS_Init",
+      "MODBUS_Close",
+      "MODBUS_ReadHolding",
+      "MODBUS_ReadHoldingPriority",
+      "MODBUS_WriteHolding",
+      "MODBUS_WriteHoldingPriority",
+      "MODBUS_WriteHolding_NoRetry",
+      "MODBUS_ReadInput",
+      "MODBUS_ReadInputPriority",
+      "MODBUS_WriteSingle",
+      "MODBUS_WriteSinglePriority",
+      "MODBUS_WriteSingle_NoRetry",
+      "MODBUS_WriteMultiple",
+      "MODBUS_WriteMultiplePriority",
+      "MODBUS_CheckConnection",
+      "MODBUS_GetRetryStats",
+      "MODBUS_SetDebugLabel",
+      "MODBUS_ClearDebugLabel"
+    ],
+    "transport_keywords": [
+      "bind",
+      "pthread_cond_broadcast",
+      "pthread_cond_destroy",
+      "pthread_cond_init",
+      "pthread_cond_signal",
+      "pthread_cond_t",
+      "pthread_cond_wait",
+      "pthread_create",
+      "pthread_join",
+      "pthread_mutex_destroy",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock",
+      "pthread_t",
+      "recvfrom",
+      "sendto",
+      "socket"
+    ]
+  },
+  {
+    "file": "modbus_functions.h",
+    "lines": 184,
+    "functions": [
+      "MODBUS_Init",
+      "MODBUS_Close",
+      "MODBUS_ReadHolding",
+      "MODBUS_ReadHoldingPriority",
+      "MODBUS_WriteHolding",
+      "MODBUS_WriteHoldingPriority",
+      "MODBUS_WriteHolding_NoRetry",
+      "MODBUS_ReadInput",
+      "MODBUS_ReadInputPriority",
+      "MODBUS_WriteSingle",
+      "MODBUS_WriteSinglePriority",
+      "MODBUS_WriteSingle_NoRetry",
+      "MODBUS_WriteMultiple",
+      "MODBUS_WriteMultiplePriority",
+      "MODBUS_CheckConnection",
+      "MODBUS_CRC16_Calc",
+      "MODBUS_GetRetryStats",
+      "MODBUS_SetDebugLabel",
+      "MODBUS_ClearDebugLabel"
+    ],
+    "transport_keywords": [
+      "socket"
+    ]
+  },
+  {
+    "file": "mount_alignment.yaml",
+    "lines": 59,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "mqtt_client.c",
+    "lines": 341,
+    "functions": [
+      "mqtt_client_connect",
+      "mqtt_client_publish",
+      "mqtt_client_ping",
+      "mqtt_client_close",
+      "now_ms",
+      "send_all",
+      "recv_all",
+      "encode_u16",
+      "encode_str",
+      "encode_remaining_length",
+      "mqtt_send_connect",
+      "mqtt_read_connack",
+      "mqtt_client_connect",
+      "mqtt_client_publish",
+      "mqtt_client_ping",
+      "mqtt_client_close"
+    ],
+    "transport_keywords": [
+      "connect",
+      "socket"
+    ]
+  },
+  {
+    "file": "mqtt_client.h",
+    "lines": 49,
+    "functions": [
+      "mqtt_client_connect",
+      "mqtt_client_publish",
+      "mqtt_client_ping",
+      "mqtt_client_close"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "mqtt_outbox.c",
+    "lines": 379,
+    "functions": [
+      "mqtt_outbox_set_enabled",
+      "mqtt_outbox_set_mqtt_enabled",
+      "timespec_add_ms",
+      "mqtt_outbox_init",
+      "mqtt_outbox_shutdown_one",
+      "mqtt_outbox_shutdown",
+      "dup_str",
+      "mqtt_outbox_enqueue_one",
+      "mqtt_outbox_enqueue",
+      "mqtt_outbox_dequeue_one",
+      "mqtt_outbox_dequeue",
+      "mqtt_outbox_dequeue_mqtt",
+      "mqtt_outbox_free",
+      "mqtt_outbox_get_status_one",
+      "mqtt_outbox_get_udp_status",
+      "mqtt_outbox_get_mqtt_status"
+    ],
+    "transport_keywords": [
+      "pthread_cond_broadcast",
+      "pthread_cond_destroy",
+      "pthread_cond_init",
+      "pthread_cond_signal",
+      "pthread_cond_t",
+      "pthread_cond_timedwait",
+      "pthread_cond_wait",
+      "pthread_mutex_destroy",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "mqtt_outbox.h",
+    "lines": 106,
+    "functions": [
+      "mqtt_outbox_set_enabled",
+      "mqtt_outbox_set_mqtt_enabled",
+      "mqtt_outbox_init",
+      "mqtt_outbox_shutdown",
+      "mqtt_outbox_enqueue",
+      "mqtt_outbox_dequeue",
+      "mqtt_outbox_dequeue_mqtt",
+      "mqtt_outbox_free",
+      "mqtt_outbox_get_udp_status",
+      "mqtt_outbox_get_mqtt_status"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "multicast_telemetry_structs.json",
+    "lines": 664,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "publish_outbox.c",
+    "lines": 355,
+    "functions": [
+      "publish_outbox_set_enabled",
+      "timespec_add_ms",
+      "publish_outbox_init",
+      "publish_outbox_shutdown_one",
+      "publish_outbox_shutdown",
+      "publish_outbox_enqueue_one",
+      "publish_outbox_enqueue",
+      "publish_outbox_enqueue_traced",
+      "publish_outbox_dequeue_one",
+      "publish_outbox_dequeue",
+      "publish_outbox_free",
+      "publish_outbox_get_status_one",
+      "publish_outbox_get_status"
+    ],
+    "transport_keywords": [
+      "pthread_cond_broadcast",
+      "pthread_cond_destroy",
+      "pthread_cond_init",
+      "pthread_cond_signal",
+      "pthread_cond_t",
+      "pthread_cond_timedwait",
+      "pthread_cond_wait",
+      "pthread_mutex_destroy",
+      "pthread_mutex_init",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "publish_outbox.h",
+    "lines": 118,
+    "functions": [
+      "publish_outbox_set_enabled",
+      "publish_outbox_init",
+      "publish_outbox_shutdown",
+      "publish_outbox_enqueue",
+      "publish_outbox_enqueue_traced",
+      "publish_outbox_dequeue",
+      "publish_outbox_free",
+      "publish_outbox_get_status"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "README.md",
+    "lines": 834,
+    "functions": [],
+    "transport_keywords": [
+      "accept",
+      "bind",
+      "socket"
+    ]
+  },
+  {
+    "file": "refactor.txt",
+    "lines": 760,
+    "functions": [],
+    "transport_keywords": [
+      "accept"
+    ]
+  },
+  {
+    "file": "report.xml",
+    "lines": 5138,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "safety_policy.yaml",
+    "lines": 85,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "session_log.c",
+    "lines": 420,
+    "functions": [
+      "ts_prefix",
+      "monotonic_ms",
+      "line_has_prefix",
+      "line_contains",
+      "should_emit_to_console",
+      "emit_line",
+      "tee_thread",
+      "mkdir_if_needed",
+      "session_log_init",
+      "session_log_set_commands_only",
+      "session_log_render_status",
+      "session_log_clear_status",
+      "session_log_shutdown",
+      "session_log_init",
+      "session_log_set_commands_only",
+      "session_log_render_status",
+      "session_log_clear_status",
+      "session_log_shutdown"
+    ],
+    "transport_keywords": [
+      "pthread_create",
+      "pthread_join",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock",
+      "pthread_t"
+    ]
+  },
+  {
+    "file": "session_log.h",
+    "lines": 37,
+    "functions": [
+      "session_log_init",
+      "session_log_set_commands_only",
+      "session_log_render_status",
+      "session_log_clear_status",
+      "session_log_shutdown"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "source_measurement_id.h",
+    "lines": 6,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "stabiliser_config.c",
+    "lines": 757,
+    "functions": [
+      "trim",
+      "strip_comment",
+      "parse_bool_value",
+      "parse_double_value",
+      "parse_int_value",
+      "parse_string_value",
+      "split_key_value",
+      "cfg_invalidate",
+      "apply_defaults",
+      "load_stabiliser_modes",
+      "load_mount_alignment",
+      "load_imu_mounting",
+      "load_camera_profiles",
+      "load_drive_dynamics",
+      "load_timing_network",
+      "load_heading_reference",
+      "require_basic_ranges",
+      "stabiliser_config_load_dir"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "stabiliser_config.h",
+    "lines": 96,
+    "functions": [
+      "stabiliser_config_load_dir"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "stabiliser_core.c",
+    "lines": 303,
+    "functions": [
+      "now_ms",
+      "command_is_stabilisable",
+      "quaternion_to_euler_deg",
+      "clamp_abs",
+      "suppress_small",
+      "prepare_passthrough",
+      "stabiliser_apply_axis_command"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "stabiliser_core.h",
+    "lines": 56,
+    "functions": [
+      "stabiliser_apply_axis_command"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "stabiliser_feedback.c",
+    "lines": 81,
+    "functions": [
+      "now_ms",
+      "read_angle_from_snapshot",
+      "stabiliser_feedback_get_snapshot"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "stabiliser_feedback.h",
+    "lines": 28,
+    "functions": [
+      "stabiliser_feedback_get_snapshot"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "stabiliser_modes.yaml",
+    "lines": 159,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "StaticDI.c",
+    "lines": 122,
+    "functions": [
+      "waitAnyKey",
+      "main"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "StaticDO.c",
+    "lines": 121,
+    "functions": [
+      "waitAnyKey",
+      "main"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "telemetry.c",
+    "lines": 793,
+    "functions": [
+      "next_feedback_publish_sequence",
+      "json_append_command_metadata",
+      "enqueue_telemetry_traced",
+      "append_continuous_segment_prefix",
+      "mapped_di_active",
+      "append_limit_status_json",
+      "send_continuous_segment_command_meta",
+      "send_continuous_segment_state",
+      "send_continuous_segment_sample",
+      "log_dio_lock_status",
+      "send_once_telemetry",
+      "send_periodic_telemetry",
+      "send_continuous_telemetry_snapshot",
+      "send_continuous_telemetry",
+      "send_dio_telemetry",
+      "Task_Send_Telemetry",
+      "Task_Send_DioTelemetry",
+      "Task_Send_ContinuousSnapshot"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "telemetry.h",
+    "lines": 83,
+    "functions": [
+      "Task_Send_Telemetry",
+      "Task_Send_DioTelemetry",
+      "Task_Send_ContinuousSnapshot",
+      "command_metadata_note_received",
+      "command_metadata_note_selected",
+      "command_metadata_note_transmitted",
+      "command_metadata_read",
+      "command_metadata_read_active"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "telemetry_mux.c",
+    "lines": 124,
+    "functions": [
+      "telemetry_mux_init",
+      "telemetry_mux_shutdown",
+      "maybe_log_transition"
+    ],
+    "transport_keywords": [
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock"
+    ]
+  },
+  {
+    "file": "telemetry_mux.h",
+    "lines": 29,
+    "functions": [
+      "telemetry_mux_init",
+      "telemetry_mux_shutdown"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "Test.md",
+    "lines": 345,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "timing_network.yaml",
+    "lines": 111,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "tools\\can_bus_harness.c",
+    "lines": 471,
+    "functions": [
+      "on_sigint",
+      "now_ms",
+      "decode_reordered_i32",
+      "decode_axis1_counts",
+      "decode_axis2_counts",
+      "counts_to_deg_signed",
+      "counts_to_deg_wrapped",
+      "print_payload",
+      "print_interpretation",
+      "parse_hex_byte",
+      "run_self_test",
+      "send_rtr",
+      "wait_for_position_reply",
+      "open_and_start_can",
+      "shutdown_can",
+      "run_live",
+      "print_usage",
+      "main"
+    ],
+    "transport_keywords": [
+      "VCI_CAN_OBJ",
+      "VCI_ClearBuffer",
+      "VCI_CloseDevice",
+      "VCI_INIT_CONFIG",
+      "VCI_InitCAN",
+      "VCI_OpenDevice",
+      "VCI_Receive",
+      "VCI_ResetCAN",
+      "VCI_StartCAN",
+      "VCI_Transmit"
+    ]
+  },
+  {
+    "file": "tools\\cppcheck\\misra_posix_defs.h",
+    "lines": 100,
+    "functions": [],
+    "transport_keywords": [
+      "socket"
+    ]
+  },
+  {
+    "file": "tools\\cppcheck\\run_misra_report.ps1",
+    "lines": 29,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "tools\\cppcheck\\run_misra_report.sh",
+    "lines": 33,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "tools\\drive_feedback_unit_tests.c",
+    "lines": 34,
+    "functions": [
+      "assert_float_eq",
+      "main"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "tools\\estimate_telemetry_latency.py",
+    "lines": 892,
+    "functions": [],
+    "transport_keywords": [
+      "bind",
+      "recvfrom",
+      "sendto",
+      "socket"
+    ]
+  },
+  {
+    "file": "tools\\io_unit_tests.c",
+    "lines": 96,
+    "functions": [
+      "write_text_file",
+      "assert_u16_eq",
+      "main"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "tools\\modbus_priority_tests.c",
+    "lines": 493,
+    "functions": [
+      "now_ms",
+      "reset_mock_state",
+      "set_drop_next_telemetry",
+      "get_last_urgent_rx_ms",
+      "get_last_motion_rx_ms",
+      "get_last_fc16",
+      "send_modbus_reply",
+      "build_read_input_reply",
+      "build_echo_reply",
+      "build_write_multiple_reply",
+      "mock_drive_thread",
+      "init_test_config",
+      "assert_true",
+      "wait_until_u64_nonzero",
+      "telemetry_spammer_thread",
+      "test_crc16_known_vector",
+      "test_fc16_frame_capture",
+      "test_urgent_preempts_dropped_telemetry",
+      "test_motion_latency_under_telemetry_load",
+      "main"
+    ],
+    "transport_keywords": [
+      "bind",
+      "pthread_create",
+      "pthread_join",
+      "pthread_mutex_lock",
+      "pthread_mutex_t",
+      "pthread_mutex_unlock",
+      "pthread_t",
+      "recvfrom",
+      "sendto",
+      "socket"
+    ]
+  },
+  {
+    "file": "tools\\qt6_lcu_monitor\\lcu_monitor_qt6.py",
+    "lines": 1260,
+    "functions": [],
+    "transport_keywords": [
+      "accept",
+      "bind",
+      "connect",
+      "recvfrom",
+      "socket"
+    ]
+  },
+  {
+    "file": "tools\\qt6_lcu_monitor\\README.md",
+    "lines": 36,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "tools\\qt6_lcu_monitor\\requirements.txt",
+    "lines": 2,
+    "functions": [],
+    "transport_keywords": []
+  },
+  {
+    "file": "tools\\tracker_can_limiter_dry_run.c",
+    "lines": 279,
+    "functions": [
+      "clampf_local",
+      "limiter_reset",
+      "limiter_step",
+      "run_tracker_series",
+      "main"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "transport.c",
+    "lines": 778,
+    "functions": [
+      "transport_init",
+      "transport_is_up",
+      "transport_register_topic",
+      "transport_topic_id",
+      "transport_publish",
+      "transport_subscribe",
+      "transport_poll",
+      "transport_shutdown",
+      "now_realtime_ms",
+      "fnv1a16",
+      "htonll_u64",
+      "ntohll_u64",
+      "set_nonblocking",
+      "iface_ipv4_addr",
+      "transport_topic_id",
+      "transport_register_topic",
+      "next_seq_for",
+      "last_seq_update_and_check",
+      "parse_group_addr",
+      "apply_defaults",
+      "open_tx_socket",
+      "open_rx_socket",
+      "transport_init",
+      "transport_is_up",
+      "transport_publish",
+      "transport_subscribe",
+      "dispatch_packet",
+      "transport_poll",
+      "transport_shutdown"
+    ],
+    "transport_keywords": [
+      "bind",
+      "recvfrom",
+      "sendto",
+      "socket"
+    ]
+  },
+  {
+    "file": "transport.h",
+    "lines": 153,
+    "functions": [
+      "transport_init",
+      "transport_is_up",
+      "transport_register_topic",
+      "transport_topic_id",
+      "transport_publish",
+      "transport_subscribe",
+      "transport_poll",
+      "transport_shutdown"
+    ],
+    "transport_keywords": [
+      "bind",
+      "socket"
+    ]
+  },
+  {
+    "file": "vendor\\controlcan\\controlcan.h",
+    "lines": 104,
+    "functions": [],
+    "transport_keywords": [
+      "VCI_BOARD_INFO",
+      "VCI_CAN_OBJ",
+      "VCI_ClearBuffer",
+      "VCI_CloseDevice",
+      "VCI_FILTER_RECORD",
+      "VCI_FindUsbDevice2",
+      "VCI_GetReceiveNum",
+      "VCI_INIT_CONFIG",
+      "VCI_InitCAN",
+      "VCI_OpenDevice",
+      "VCI_ReadBoardInfo",
+      "VCI_Receive",
+      "VCI_ResetCAN",
+      "VCI_SetReference",
+      "VCI_StartCAN",
+      "VCI_Transmit",
+      "VCI_USBCAN1",
+      "VCI_USBCAN2",
+      "VCI_USBCAN2A",
+      "VCI_USBCAN_2E_U",
+      "VCI_USBCAN_E_U",
+      "VCI_UsbDeviceReset"
+    ]
+  },
+  {
+    "file": "wcs_client.py",
+    "lines": 243,
+    "functions": [],
+    "transport_keywords": [
+      "bind",
+      "connect",
+      "socket"
+    ]
+  },
+  {
+    "file": "wcs_io_commands.c",
+    "lines": 544,
+    "functions": [
+      "wcs_io_is_io_command",
+      "set_msg",
+      "bit_u16",
+      "append_kv",
+      "sleep_ms",
+      "log_relay_hint_u16",
+      "log_do_write_human_u16",
+      "relay_pulse_pair",
+      "require_channel",
+      "wcs_io_execute",
+      "add_bits_fields",
+      "wcs_io_append_body_fields"
+    ],
+    "transport_keywords": []
+  },
+  {
+    "file": "wcs_io_commands.h",
+    "lines": 74,
+    "functions": [
+      "wcs_io_is_io_command",
+      "wcs_io_execute",
+      "wcs_io_append_body_fields"
+    ],
+    "transport_keywords": []
+  }
+]

@@ -1,0 +1,412 @@
+
+--- PAGE 1 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+ 
+Revision No: 0.3        Date: 04-03-2026 
+  
+ 
+ 
+ 
+ 
+ 
+Modbus Software 
+Protocol Document 
+Over UDP 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 2 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+ 
+Revision No: 0.3        Date: 04-03-2026 
+  
+ 
+Contents 
+1. Revision History ........................................................................................... 4 
+2. Ethernet Communication ............................................................................. 5 
+2.1 Communication Port Settings: ................................................................................................... 5 
+2.2 IP Address Configuration of Amplifier ....................................................................................... 5 
+3. Software Communication Protocol .............................................................. 7 
+3.1 CRC Calculation: ......................................................................................................................... 7 
+4. Frame Format: ............................................................................................. 8 
+4.1 Different Standard Function codes used are ...................................................................... 8 
+4.2 Frame Format Query and Response for Reading of Input Registers................................... 8 
+4.3 Frame Format Query and Response for Reading of  Holding Registers .............................. 8 
+4.4 Frame Format Query and Response for Writing of  Multiple registers .............................. 9 
+4.5 Frame Format Query and Response for Writing of  Single Register ................................... 9 
+4.6 Address list for Reading & Writing of holding registers. ................................................... 10 
+4.7 Address list for Reading of Read registers. ....................................................................... 10 
+4.8 Address list for Writing of Command registers. ................................................................ 10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 3 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+ 
+Revision No: 0.3        Date: 04-03-2026 
+  
+Figure 1: Nport utility 5 
+Figure 2: Moxa utility 6 
+Figure 3: Moxa utility - operation modes 6 
+Figure 4: Moxa utility - screen config theIP address 6 
+ 
+ 
+
+--- PAGE 4 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+ 
+Revision No: 0.3        Date: 04-03-2026 
+  
+1. Revision History 
+Rev 
+No 
+ 
+Date 
+ 
+Revision Data 
+ 
+Created / Modified by 
+ 
+Approved 
+0.1 09-09-2025 Original Document Navyasri  
+0.2 16-12-2025 Modbus address are modified Navyasri  
+0.3 06-02-2026 Modbus address are modified Navyasri  
+
+--- PAGE 5 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 5 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+2. Ethernet Communication 
+2.1 Communication Port Settings: 
+Communication between the controller and amplifier will take place by Ethernet Port with 
+UDP as Base Protocol and Data Frame of Modbus RTU. 
+The IP Address of the module can be set by ‘Nport Search’ Utility Software 
+2.2 IP Address Configuration of Amplifier 
+The Configuration of IP Address of Amplifier is as follows: 
+1. Open “N-Port Search Utility” to configure the IP address of Amplifier. 
+ 
+ 
+ 
+2. When drive supply is appropriate and Ethernet Connection is correct, following 
+window will open, displaying mac and Lan address of the connected amplifier. 
+ 
+Figure 1: Nport utility 
+3. Double click on “MiiNePort E-3-H” to open the setting. Now on left hand side of 
+the screen under Basic Setting open Network Settings, Set respective IP address 
+(Amplifier address) as per required, net mask and submit. 
+
+
+--- PAGE 6 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 6 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+ 
+Figure 2: Moxa utility 
+4. Note: Device Name can be set as per user requirement. 
+5. IP Address for Drive is “192.168.16.20” 
+6. Now click on Operation Modes, Set the mode as UDP and set the destination 
+address of the device which is going to communicate with the amplifier as well as 
+set the port numbers (Highlighted in the below screenshot) too. Press ‘Submit’ 
+ 
+Figure 3: Moxa utility - operation modes 
+7. After all setting is done click on Save and restart button. 
+ 
+Figure 4: Moxa utility - screen config theIP address 
+8. Now wait for 2 minutes and restart the amplifier. After restarting the amplifier, 
+the device is ready for communication with new IP address. 
+ 
+ 
+
+
+--- PAGE 7 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 7 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+3. Software Communication Protocol 
+Different Software protocols can be implemented over RS 422. We prefer to implement 
+standard MoDBus protocol over RS422. Here the CRC used is Standard Modbus CRC16. The 
+data format used is Big Endian. 
+3.1 CRC Calculation: 
+Step-by-Step CRC Calculation Formula: 
+For each byte di ∈ D (from index 0 to n−1n-1n−1): 
+1. XOR the CRC with the data byte: 
+CRC=CRC ⊕ di 
+2. For each of the 8 bits (i from 0 to 7): 
+if (CRC&0x0001) = 1:   CRC = (CRC≫1)⊕0xA001 
+else: CRC=CRC≫1 
+Where: 
+a. ⊕ is bitwise XOR 
+b. ≫ is bitwise right shift 
+Final Result: 
+ The final 16-bit CRC is appended to the Modbus frame. 
+ Low byte first, then high byte. 
+If:  CRC final =0xABCD 
+Then transmitted as:   Byte 1=0xCD,   Byte 2=0Xab 
+  
+
+--- PAGE 8 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 8 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+4. Frame Format: 
+4.1 Different Standard Function codes used are 
+Function Code Description 
+3 Read Holding Registers 
+4 Read Input Registers 
+6 Force Single Register 
+16 (0x10) Pre-set Multiple Registers 
+4.2 Frame Format Query and Response for Reading of Input Registers 
+Read Input Registers (0x04) 
+QUERY 
+ 
+RESPONSE  Field Names Hex Field Names Hex 
+Slave Address Device ID Slave Address Device ID 
+Function 4 Function 4 
+Starting Address Hi 0 Byte Count 4 
+Starting Address Low 3C Data Hi 0 
+No. Of Registers Hi 0 Data Low 0 
+No. Of Registers Low 2 Data Hi 0 
+Error Check CRC Low B1 Data Low 0 
+Error Check CRC HI C7 Error Check CRC Low FB 
+  
+Error Check CRC HI 84 
+4.3 Frame Format Query and Response for Reading of  Holding Registers 
+Read Holding Registers (0x03) 
+QUERY 
+ 
+RESPONSE  
+Field Names Hex Field Names Hex 
+Slave Address Device ID Slave Address Device ID 
+Function 3 Function 3 
+Starting Address Hi 0 Byte Count 4 
+Starting Address Low 6 Data1 Hi 3 
+No. Of Registers Hi 0 Data1 Low E8 
+No. Of Registers Low 2 Data2 Hi 0 
+Error Check CRC Low 24 Data2 Low 0 
+Error Check CRC HI 0A Error Check CRC Low 7A 
+  
+Error Check CRC HI 43 
+ 
+ 
+ 
+ 
+
+--- PAGE 9 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 9 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+4.4 Frame Format Query and Response for Writing of  Multiple registers 
+Write Multiple registers (0X10) 
+Query  Response  
+Field Name hex Field Name hex 
+Slave Address Device ID Slave Address Device ID 
+Function 10 Function 10 
+Starting Address Hi 0 Starting Address Hi 0 
+Starting Address Low 0 Starting Address Low 0 
+No. Of Registers Hi 0 No. Of Registers Hi 0 
+No. Of Registers Low 2 No. Of Registers Low 2 
+Byte Count 4 Error Check CRC Low 41 
+Data Hi 0 Error Check CRC HI C8 
+Data Low A   Data Hi 0   Data Low 0   Error Check CRC Low D3 
+  Error Check CRC HI AD 
+  
+4.5 Frame Format Query and Response for Writing of  Single Register 
+Force Single Register (0x06)  
+QUERY  RESPONSE  
+Field Names Hex Field Names Hex 
+Slave Address Device ID Slave Address Device ID 
+Function 6 Function 6 
+Starting Address Hi 0 Starting Address Hi 0 
+Starting Address Low 6A Starting Address Low 6A 
+Data Hi 0 Data Hi 0 
+Data Low 1 Data Low 1 
+Error Check CRC Low 68 Error Check CRC Low 68 
+Error Check CRC HI 16 Error Check CRC HI 16 
+ 
+
+--- PAGE 10 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 10 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+4.6 Address list for Reading & Writing of holding registers. 
+Read -0x03 / Write - 0x10 
+Application Para Mul Factor Units ADDRESS 
+AXIS_1 AXIS_2 
+Position *100 mm 282 782 
+Velocity  mm/sec 284 784 
+Acceleration  mm/sec^2 286 786 
+Deceleration  mm/sec^2 288 788 
+Home Offset *100 deg 310 810 
+Position in Degree *100 deg 314 814 
+Degree Lower limit *100 deg 316 816 
+Degree Upper limit *100 deg 318 818 
+4.7 Address list for Reading of Read registers. 
+ReadOnly-0x04 
+Application Read Para Mul Factor Units ADDRESS 
+AXIS_1 AXIS_2 
+Version  mm 350 850 
+Revision   352 852 
+ReleaseDate   354 854 
+Absolute Enc Position in Counts   408 908 
+Absolute Enc Position in Degree *100 deg 410 91f0 
+Absolute Enc Position in mm *100 mm 412 912 
+Resolver Position in Degree *100 deg 414 914 
+Resolver Position in mm *100 mm 416 916 
+Actual RPM  rpm 418 918 
+Actual current *100 rms 420 920 
+IO  Status  value 422  
+System Status  value 424 924 
+ DC Bus Vltge  Vlts 426  
+4.8 Address list for Writing of Command registers. 
+Commands-0x06 
+Commands Value ADDRESS 
+Outputs operation data 439 
+Halt 
+1 - AXIS_1 
+2 - AXIS_2 
+3 - BOTH AXIS 
+445 
+Emg. stop 446 
+Disable 447 
+Enable 448 
+Reset 449 
+Position Move 451 
+Home Position Move in deg 452 
+Velocity Fwd Move 453 
+Velocity Rev Move 454 
+Position Move in deg 455 
+Position Move in Deg Limit Check 458 
+
+--- PAGE 11 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 11 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+Commands 
+a. Outputs operation -  
+ Modbus Address 422. To check the input output status. 
+ check the output configuration 
+ select output config as manual operation  
+ Then send the Modbus write command for address – 439  
+ If the 4th and 3rd  input as manual operation  
+ And we can on and off the output by sending the data on this address 
+ Data need to be send as this way 12(decimal) – 0x1100 
+ This will turn on both 3rd and 4th inputs 
+ Data need to be send as this way 8(decimal) – 0x1000 
+ This will turn off 3rd and turn on 4th inputs 
+ A bit value of 1 indicates that the output is active (High). 
+ A bit value of 0 indicates that the output is inactive (Low). 
+Bits  8 7 6 5 4 3 2 1 0 
+Data OP8 OP7 OP6 OP5 OP4 OP3 OP2 OP1 0 
+ 
+ 
+b. Position Mode Commands 
+In position mode, the motor requires position, speed, acceleration, and deceleration values to 
+be set before initiating a move. 
+Example: If speed, acceleration, and deceleration values remain constant, they only need 
+to be set once. Subsequently, only the target position needs to be sent whenever it 
+changes. 
+The motor will automatically move forward or reverse as needed to reach the specified 
+position. 
+ 
+c. Velocity Mode Commands 
+In velocity mode, speed, acceleration, and deceleration values must be configured before 
+issuing a move command. 
+Example: If these parameters are fixed, there is no need to resend them. The velocity 
+command can be issued directly to initiate motion. 
+ 
+  
+
+--- PAGE 12 ---
+Electropneumatics Drives and Controls Pvt. Ltd. 
+Page 12 of 8 
+Gat No. 257, Kharabe Wadi, Chakan-Talegaon Road, Chakan, Pune 410 501, India. 
+Tel.: +91 (0)2135 667500 Fax.: +91 (0)2135 667502 
+ 
+ 
+ Address for Fault register and its bit position value. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  Input output status – On address – 422  
+o A bit value of 1 indicates that the input or output is active (High). 
+o A bit value of 0 indicates that the input or output is inactive (Low). 
+1) 0xAABBCCDD 
+NOTE :  
+1. Where AA/BB/ CC/DD are just for byte representation purpose only it can be any 
+value 
+Byte 1 DD->    Byte 2 CC-> 
+Bit 1 (LSB)  represent input -1 Bit 1 (LSB)  represent Output -1  
+Bit 2 represent input -2  Bit 2 represent Output -2 
+Bit 3 represent input -3  Bit 3 represent Output -3 
+Bit 4 represent input -4  Bit 4 represent Output -4 
+Bit 5 represent input -5  Bit 5 represent Output -5 
+Bit 6 represent input -6  Bit 6 represent Output -6 
+Bit 7 represent input - 7  Bit 7 represent Output -7 
+Bit 8 (MSB)  represent input -8 Bit 8 (MSB)  represent Output -8  
+ 
+Address 
+Fault status 424/924 xxxxxx 
+Fault status 
+Fault/Status Bit Wise Access 
+Short Circuit Fault Bit Wise 0x0001 
+System Healthy Bit Wise 0x0002 
+Rated Current Fault Bit Wise 0x0004 
+Over temperature Fault Bit Wise 0x0008 
+Over Voltage Fault Bit Wise 0x0010 
+Under Voltage Fault Bit Wise 0x0020 
+Motion Error Fault Bit Wise 0x0040 
+Drive Disable Bit Wise 0x0080 
+Eeprom Data Error Bit Wise 0x0100 
+Commutation Error Bit Wise 0x0200 
+Lock Rotor Fault Bit Wise 0x0400 
+Emergency Error Bit Wise 0x0800 
+Command Error Bit Wise 0x4000 
+Motion Complete Flag Bit Wise 0x8000 

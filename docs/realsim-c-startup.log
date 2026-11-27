@@ -1,0 +1,905 @@
+[CONFIG][WARN] AXIS1.ABS_POS_DEG=410 is not present in the supported Scorpio Modbus map (Scorpio_Modbusframe.pdf, section 4.6/4.7/4.8)
+[CONFIG][WARN] AXIS2.ABS_POS_DEG=910 is not present in the supported Scorpio Modbus map (Scorpio_Modbusframe.pdf, section 4.6/4.7/4.8)
+[CONFIG][WARN] COMMAND_REGISTERS.CMD_POS_MOVE_DEG=458 is not present in the supported Scorpio Modbus map (Scorpio_Modbusframe.pdf, section 4.6/4.7/4.8)
+2026-11-25 10:19:49.900 [INF] Session log: logs/drive_control_20261125_101949.log
+2026-11-25 10:19:50.076 
+2026-11-25 10:19:50.077 =====================================
+2026-11-25 10:19:50.078  LCU STARTED SUCCESSFULLY
+2026-11-25 10:19:50.079  TCP  : WCS -> LCU (Commands)
+2026-11-25 10:19:50.080  UDP MCAST : LCU -> LAN (Events/Telemetry JSON)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[s[H[HLCU Status  uptime=0s  drive=DOWN  can=DOWN  cmd_q=0/1  pub_q=4/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   0.00     -      0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     -      0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       0        0        0        0       
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    0        0        0        0       
+[u2026-11-25 10:19:50.082 =====================================
+2026-11-25 10:19:50.091 [OK] UDP ready 169.254.214.170:53011
+2026-11-25 10:19:50.092 [MODBUS] Local bind 169.254.214.171:53010
+2026-11-25 10:19:50.095 [LCU] Waiting for WCS TCP connection on 169.254.214.171:6001 (expecting WCS IP 169.254.214.172)
+2026-11-25 10:19:50.096 [DBG] [CAN][TRACK] axis=TILT reset reason=can_link_closed
+2026-11-25 10:19:50.096 [DBG] [CAN][TRACK] axis=PAN reset reason=can_link_closed
+2026-11-25 10:19:50.098 [TRANSPORT] Ready 239.255.0.1:50100 (ttl=1 loop=1 iface=169.254.214.171 rx=off)
+2026-11-25 10:19:50.098 [UDP CAN] 169.254.214.171:53020 -> simulator 169.254.214.170:53021
+2026-11-25 10:19:50.099 [DRIVE] Connected (Modbus responsive)
+2026-11-25 10:19:50.100 [LCU][MBDBG] reason=status_check_connected connected=1 last_probe_ok=1 consec_fail=0 status_check=1/5000ms unit=1 drive=169.254.214.170:53011 local=169.254.214.171:53010 age_probe=0ms age_ok=0ms age_fail=0ms age_change=0ms cmd_id=- cmd_name=- axis=- mb(req=1 send=1 retry=0 fail=0 rx_to=0 crc_bad=0)
+2026-11-25 10:19:50.103 [DBG] [CAN][TRACK] axis=TILT reset reason=can_reconnected
+2026-11-25 10:19:50.104 [DBG] [CAN][TRACK] axis=PAN reset reason=can_reconnected
+2026-11-25 10:19:50.104 [DRIVE] PAN fault status (reg=924): raw=0x8082, system_ok=1, set_bits=[DriveDisable, MotionComplete]
+2026-11-25 10:19:50.105 [DBG] [CAN][TRACK] axis=TILT reset reason=reset_can_registers
+2026-11-25 10:19:50.106 [DBG] [CAN][TRACK] axis=PAN reset reason=reset_can_registers
+2026-11-25 10:19:50.107 [DRIVE] Reset CAN registers sent to BOTH over CAN
+2026-11-25 10:19:50.108 [DRIVE] Reset CAN registers for both axes during startup sync
+2026-11-25 10:19:50.109 [DBG] [CAN][TX] label=startup_velocity_profile id=0x001 axis=0 cmd=41 vel=2.000 accel=4.000 decel=4.000 shared_accdec=4.000 payload=00 00 00 29 01 90 07 D0
+2026-11-25 10:19:50.109 [DBG] [CAN][TX] label=startup_velocity_profile id=0x001 axis=1 cmd=41 vel=2.000 accel=4.000 decel=4.000 shared_accdec=4.000 payload=00 00 01 29 01 90 07 D0
+2026-11-25 10:19:50.110 [DRIVE] Sent startup CAN velocity profile to both axes vel=2.000 accel=4.000 decel=4.000
+2026-11-25 10:19:50.111 [DRIVE] TILT fault status (reg=424): raw=0x8082, system_ok=1, set_bits=[DriveDisable, MotionComplete]
+2026-11-25 10:19:50.112 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+2026-11-25 10:19:50.113 [DIO][PORT] raw di=0x0000 do=0x0000 connected=1 di_valid=1 | PAN_LOCK A(DI10)=0 B(DI11)=0 state=UNLOCKED | TILT_LOCK A(DI8)=0 B(DI9)=0 state=UNLOCKED | PAN_LIMIT min(DI3)=0 max(DI4)=0 | TILT_LIMIT min(DI0)=0 max(DI1)=0
+2026-11-25 10:19:50.114 [DRIVE] Wrote TILT min limit -50.00 deg to register=316
+2026-11-25 10:19:50.115 [DRIVE] Wrote TILT max limit -0.00 deg to register=318
+2026-11-25 10:19:50.115 [DRIVE] Wrote PAN min limit -90.00 deg to register=816
+2026-11-25 10:19:50.116 [DRIVE] Wrote PAN max limit 90.00 deg to register=818
+2026-11-25 10:19:50.116 [DRIVE] Startup sync complete: drive limits confirmed
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=0s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       479      2124     2098     2098    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    479      2124     2098     2098    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=0s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2580     2207     2111     2111    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2580     2207     2111     2111    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=0s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1663     1964     2388     2310    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1663     1964     2388     2310    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=1s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1687     948      2399     2266    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1687     948      2399     2266    
+[u2026-11-25 10:19:51.152 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=1s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3856     2301     2064     2209    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3856     2301     2064     2209    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=1s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3973     2130     2125     2220    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3973     2130     2125     2220    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=1s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       203      1168     2056     2163    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    203      1168     2056     2163    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=2s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       565      1463     1925     2142    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    565      1463     1925     2142    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=2s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3369     1641     1788     2078    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3369     1641     1788     2078    
+[u2026-11-25 10:19:52.342 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=2s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       640      1119     1491     2007    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    640      1119     1491     2007    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=2s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3987     1544     1767     2019    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3987     1544     1767     2019    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=3s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1651     1674     2150     2032    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1651     1674     2150     2032    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=3s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3758     2500     2460     2089    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3758     2500     2460     2089    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=3s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2381     1817     2497     2099    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2381     1817     2497     2099    
+[u2026-11-25 10:19:53.589 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=3s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1544     2029     2231     2108    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1544     2029     2231     2108    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=4s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       4527     2317     1887     2071    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    4527     2317     1887     2071    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=4s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2678     3387     1759     2066    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2678     3387     1759     2066    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=4s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       184      921      1897     2051    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    184      921      1897     2051    
+[u2026-11-25 10:19:54.600 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=4s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       474      1510     2242     2084    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    474      1510     2242     2084    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=5s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1071     2957     2506     2098    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1071     2957     2506     2098    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=5s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       277      1789     2276     2103    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    277      1789     2276     2103    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=5s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1316     1875     2399     2125    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1316     1875     2399     2125    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=5s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1975     2135     2402     2129    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1975     2135     2402     2129    
+[u2026-11-25 10:19:55.891 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=6s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1697     1623     2056     2120    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1697     1623     2056     2120    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=6s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3491     2845     2085     2126    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3491     2845     2085     2126    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=6s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       242      2432     2288     2133    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    242      2432     2288     2133    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=6s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3937     3009     2605     2162    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3937     3009     2605     2162    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=7s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2569     3799     3029     2199    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2569     3799     3029     2199    
+[u2026-11-25 10:19:57.091 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=7s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       4806     1995     2753     2206    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    4806     1995     2753     2206    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=7s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3732     2495     2483     2221    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3732     2495     2483     2221    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=7s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2503     2048     2298     2198    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2503     2048     2298     2198    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=8s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3998     1866     2005     2184    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3998     1866     2005     2184    
+[u2026-11-25 10:19:58.096 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=8s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1782     2263     2389     2230    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1782     2263     2389     2230    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=8s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       223      3590     2952     2257    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    223      3590     2952     2257    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=8s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2650     2287     2888     2277    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2650     2287     2888     2277    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=9s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1782     1511     2009     2261    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1782     1511     2009     2261    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=9s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1363     1615     1586     2267    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1363     1615     1586     2267    
+[u2026-11-25 10:19:59.350 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=9s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2170     2696     1989     2291    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2170     2696     1989     2291    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=9s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3854     2063     2132     2295    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3854     2063     2132     2295    
+[u2026-11-25 10:20:00.080 [DRIVE] PAN fault status (reg=924): raw=0x8082, system_ok=1, set_bits=[DriveDisable, MotionComplete]
+2026-11-25 10:20:00.082 [DRIVE] TILT fault status (reg=424): raw=0x8082, system_ok=1, set_bits=[DriveDisable, MotionComplete]
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=10s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2386     2199     2194     2297    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2386     2199     2194     2297    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=10s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3127     2138     2154     2274    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3127     2138     2154     2274    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=10s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       4215     1409     2011     2265    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    4215     1409     2011     2265    
+[u2026-11-25 10:20:00.597 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=10s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3776     3473     2724     2306    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3776     3473     2724     2306    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=11s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1667     3344     2968     2347    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1667     3344     2968     2347    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=11s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2148     2681     2634     2372    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2148     2681     2634     2372    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=11s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       2569     1994     2203     2363    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    2569     1994     2203     2363    
+[u2026-11-25 10:20:01.601 [WRN] [DIO][MCAST] IO telemetry missing on 239.255.0.2:50009 topic 'io_status'
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=11s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       1460     1159     1539     2321    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    1460     1159     1539     2321    
+[u[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[HLCU Status  uptime=12s  drive=UP  can=UP  cmd_q=0/1  pub_q=0/128
+Axis   Angle    Src    Target   Pending  InProg  Prio    CmdSrc  VelD    AccD    DecD   
+TILT   10.00    CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+PAN    0.00     CAN    0.00     N        N       NORM    NORM    0.00    0.00    0.00   
+Latency(us)  Inst     Avg100ms Avg500ms Avg60s
+E2E          0        0        0        0       
+Issue        0        0        0        0       
+WireResp     0        0        0        0       
+Fb->Up       3764     3359     1962     2327    
+E2E-MB       0        0        0        0       
+E2E-CAN      0        0        0        0       
+Issue-MB     0        0        0        0       
+Issue-CAN    0        0        0        0       
+Wire-MB      0        0        0        0       
+Wire-CAN     0        0        0        0       
+FbMB->Up     0        0        0        0       
+FbCAN->Up    3764     3359     1962     2327    
+[u2026-11-25 10:20:02.217 [DBG] [CAN][TRACK] axis=TILT reset reason=can_link_closed
+2026-11-25 10:20:02.218 [DBG] [CAN][TRACK] axis=PAN reset reason=can_link_closed
+2026-11-25 10:20:02.219 [DBG] [CAN][TRACK] axis=TILT reset reason=cache_invalidated
+2026-11-25 10:20:02.219 [DBG] [CAN][TRACK] axis=PAN reset reason=cache_invalidated
+2026-11-25 10:20:02.220 [TRANSPORT] Drops: invalid=0 stale=0 out_of_order=0 too_large=0
+[s[H[1;1H[2K[2;1H[2K[3;1H[2K[4;1H[2K[5;1H[2K[6;1H[2K[7;1H[2K[8;1H[2K[9;1H[2K[10;1H[2K[11;1H[2K[12;1H[2K[13;1H[2K[14;1H[2K[15;1H[2K[16;1H[2K[17;1H[2K[u

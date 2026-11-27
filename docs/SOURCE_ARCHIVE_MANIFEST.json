@@ -1,0 +1,1486 @@
+[
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/.vscode/c_cpp_properties.json",
+    "size": 382,
+    "crc32": "80565b6e",
+    "extracted": true,
+    "sha256": "e6ad23ec81916c7229439e5c9ce7bf7400951d819d1f95c47ad2af6b7ab64d61"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/.vscode/launch.json",
+    "size": 624,
+    "crc32": "e43bcbd2",
+    "extracted": true,
+    "sha256": "c297a60274064c16378d372c45e8b2d0d7c5f844c421da4c45e3b4b963b39213"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/.vscode/settings.json",
+    "size": 1511,
+    "crc32": "7f7a4414",
+    "extracted": true,
+    "sha256": "9106ee48f9769e8ef34e29e04f2cbc4c1c3eb902b8992b1a9d3a037225f4ce85"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/ack_builder.c",
+    "size": 12101,
+    "crc32": "dcba26b5",
+    "extracted": true,
+    "sha256": "ff300bd38f829b5e718fc52328385bac7d1b4fab48a31cfc03cd465f55b89c75"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/ack_builder.h",
+    "size": 2718,
+    "crc32": "70a11413",
+    "extracted": true,
+    "sha256": "2bd09b00fb9daff89df6d603d1dd39ead66180e349f938cbfc7b0907458b8934"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/advantech_usb5830_driver.c",
+    "size": 6450,
+    "crc32": "bb4ed664",
+    "extracted": true,
+    "sha256": "166a067be2b948c82cf1ed786845f04beb140bddf917a8d5cf492db9389d4d25"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/advantech_usb5830_driver.h",
+    "size": 2605,
+    "crc32": "0e4ea907",
+    "extracted": true,
+    "sha256": "044344cc99ab6e03e6ee0da311e916e0079f2cad603c88928dbb275d138544c5"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/app_health.c",
+    "size": 1869,
+    "crc32": "54e84abe",
+    "extracted": true,
+    "sha256": "f57ad5fd6567a294fe9066a402e0a2e9cf581b7aafd5ecaf23fe2af157e541cc"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/app_health.h",
+    "size": 1009,
+    "crc32": "09e4bf73",
+    "extracted": true,
+    "sha256": "6e55bd08ce1835ee44a4b51b3b9a6fc5669644e6d672db6a2eb7e93c9116cec9"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/axis_helper.h",
+    "size": 2388,
+    "crc32": "2fff0287",
+    "extracted": true,
+    "sha256": "af9c5d112ba2da62e422e1da4b0e820e0f77effc150a46b0096bc84c5d067fa1"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/bdaqctrl.h",
+    "size": 624045,
+    "crc32": "0daa5dcd",
+    "extracted": true,
+    "sha256": "44d261bfd4cf747328b443cb990e3e2d8b483d5781461a0b9ef21ba5785271e4"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/bin/drive_control",
+    "size": 385520,
+    "crc32": "2c3d66a0",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/bin/libcontrolcan.so",
+    "size": 89152,
+    "crc32": "b393c2f2",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/camera_profiles.yaml",
+    "size": 4057,
+    "crc32": "6f88b025",
+    "extracted": true,
+    "sha256": "3dd8c339ca03e0227ab1414cf1f5ad01a4643719146375021971cac87e3f9258"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/can_protocol.c",
+    "size": 2240,
+    "crc32": "7d2f0489",
+    "extracted": true,
+    "sha256": "a152911744d8b7b914893bd14fcdc1bee83ed25a075630a497f7b10b1a484845"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/can_protocol.h",
+    "size": 649,
+    "crc32": "d557589d",
+    "extracted": true,
+    "sha256": "385c6bc1bcd8d55a563b05c39619596233a6831463155388b0c8d6bb2c09e199"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/can_telemetry_provider.c",
+    "size": 9047,
+    "crc32": "d236f85e",
+    "extracted": true,
+    "sha256": "c9e9f6d03cec6a11bd48d8bd4cf9a913120a6a9d70234d3aea42b73481353b40"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/can_telemetry_provider.h",
+    "size": 1031,
+    "crc32": "3aa014d2",
+    "extracted": true,
+    "sha256": "7913d71d18185c216b615e99e90f6c667d4b31c6e0c393fcca53f596dbce43ab"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/can_transport.c",
+    "size": 4620,
+    "crc32": "5dd03779",
+    "extracted": true,
+    "sha256": "9a92e0ab2854a3ae67cb3361f56989b8eef63c8c8ab88bf43eebc22b19eb8e08"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/can_transport.h",
+    "size": 868,
+    "crc32": "5d99b9bc",
+    "extracted": true,
+    "sha256": "d6d796b98fe4a37f2cc724d24767457d3e3a3493fac14f6b5633dceeaa110a0c"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/cJSON.c",
+    "size": 83590,
+    "crc32": "58108745",
+    "extracted": true,
+    "sha256": "7d05ec953edbcff23f06b27f634839f95761b23cc784505b1294a130dfa20d26"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/cJSON.h",
+    "size": 16700,
+    "crc32": "2ee9bc4d",
+    "extracted": true,
+    "sha256": "254db291898b17874be2503607afe483ecd80274effb427a88da9029b0a26e6b"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/cmd_queue.c",
+    "size": 4170,
+    "crc32": "f00dece5",
+    "extracted": true,
+    "sha256": "5afd04d4816a9175e77b3c6c3243ebae6df4e7f099c791af64d7f7baea55624d"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/cmd_queue.h",
+    "size": 2780,
+    "crc32": "8a179fbf",
+    "extracted": true,
+    "sha256": "b0fbbfa9b973e4894c9891e77083b0c0e05effc90be0a0c84fcaf114d4cd998f"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/command_handler.c",
+    "size": 1954,
+    "crc32": "cdc4589d",
+    "extracted": true,
+    "sha256": "c13fdfe1b4c82bf248d9933dae38c58e494d35f693e0e4a81a9196f50d8b5e39"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/command_handler.h",
+    "size": 1241,
+    "crc32": "f0e049b4",
+    "extracted": true,
+    "sha256": "034a14dfa6a7eeb960a55871be5f912076239f2cd8d0c3cea4bc4f0172a62a54"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/command_parser.c",
+    "size": 26442,
+    "crc32": "944b699f",
+    "extracted": true,
+    "sha256": "e8914dab5ed20af57b5c390f7690544a4852f61f14008e0c184fb99faea178a7"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/command_parser.h",
+    "size": 6572,
+    "crc32": "e518efd4",
+    "extracted": true,
+    "sha256": "0fc32e070a908bdfeaea7523e83c2ef602da47e2a7e577590226b9d349ec7bb1"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/command_timing.c",
+    "size": 9910,
+    "crc32": "2b91179f",
+    "extracted": true,
+    "sha256": "bafe85fab246f67c72258e8025eec43ed53db5e413019fe8ddfb2ca32d17748d"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/command_timing.h",
+    "size": 2656,
+    "crc32": "1e5dc35e",
+    "extracted": true,
+    "sha256": "638e9d103d9c8091d73addf9644681f953fc9823c723d2d88e5bc9355cca767c"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/compatibility.h",
+    "size": 763,
+    "crc32": "d9504b1c",
+    "extracted": true,
+    "sha256": "a8aed837ef1c9ba1e709179857ca0196cf2c295576447fbcddddc2ce4d2713a3"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/config - Copy.ini",
+    "size": 1677,
+    "crc32": "0ab6adb8",
+    "extracted": true,
+    "sha256": "135a7ea3a2f4dc65e137a5e6148cca7cc1e54aed8a52ff5d8a1aab4c3e63d871"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/config.ini",
+    "size": 8231,
+    "crc32": "d89fd43f",
+    "extracted": true,
+    "sha256": "c37e9158ca0ba1598613a1564667a32edc517c96ae77dfad9f1d4496d593c68c"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/config.ini.save",
+    "size": 4465,
+    "crc32": "3a6c0487",
+    "extracted": true,
+    "sha256": "ec9e53bc4a0e09bba479fecf6207aab1217f6f5a1099004ad8d698d44022f735"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/coordinate_convention.yaml",
+    "size": 1644,
+    "crc32": "0325854f",
+    "extracted": true,
+    "sha256": "8d56da85ceea1c2bb72e3e93a58fe280933285630c8324f2e45e4dde2c5e8d91"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/cppcheck_compat.h",
+    "size": 1149,
+    "crc32": "6bc23539",
+    "extracted": true,
+    "sha256": "8fd3fc1849f64a06cb6cbb0e80de8beef9e70505f4b829083fa1faafb249d773"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/create_virtual_interfaces_dev.sh",
+    "size": 3360,
+    "crc32": "a5ed12c6",
+    "extracted": true,
+    "sha256": "06baf320a6e95a544019f6edd530a85f71ee1f0390870ff8eaedf1ce05bad4f2"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/create_virtual_interfaces_dev_v2.sh",
+    "size": 6074,
+    "crc32": "75ceca17",
+    "extracted": true,
+    "sha256": "84cfc03cc78153c7ebbf1daf7ad1a2d687bef235f05ff9742f8aff3c41a2b4ce"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/DemoDevice.xml",
+    "size": 45933,
+    "crc32": "055e57db",
+    "extracted": true,
+    "sha256": "c85d3848f94011ba64c1404e34bce2f845ddf2090eb61d346803f4b4ac7ddbe9"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/digital_io_provider.c",
+    "size": 3349,
+    "crc32": "a1243216",
+    "extracted": true,
+    "sha256": "888f6863b2be10b8f1d963f9ae5c82dd47879f419eee931ef6da21e9ae47a581"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/digital_io_provider.h",
+    "size": 3177,
+    "crc32": "f154f790",
+    "extracted": true,
+    "sha256": "36e85bc1efed19bb378a4f2b0ad64ceb6ace12c3c07f70fec6261ce155b418d2"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/dio_multicast_client.c",
+    "size": 24576,
+    "crc32": "a1e758a0",
+    "extracted": true,
+    "sha256": "39ace34206e409a1980dd7733ed351a3712be6b4f27437eb043ba8bbabfa8d5f"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/dio_multicast_client.h",
+    "size": 1230,
+    "crc32": "562cda0d",
+    "extracted": true,
+    "sha256": "6e3aeccd48d24139237a7ff0dc070f085e2b3b194848ebb117327f9f392a8760"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/disable_ipv6_virtual_interfaces.patch",
+    "size": 2042,
+    "crc32": "aab683df",
+    "extracted": true,
+    "sha256": "85e42b9d15e46cc5d407b242e24eb9806608afa0edc2da3b792a08130b922aed"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/Doxyfile",
+    "size": 1368,
+    "crc32": "571289c0",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_can.c",
+    "size": 52882,
+    "crc32": "8a348e6b",
+    "extracted": true,
+    "sha256": "7ef5f4246b2fdbccb96c1a4b2c0f34c24cfb822f767f29177b82226e22c501fa"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_can.h",
+    "size": 853,
+    "crc32": "af2a6a49",
+    "extracted": true,
+    "sha256": "2e012e6ae5b7983fbc91f085c1a48c810e57ba53c365ed50d10f2f7a7800967b"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_cmd_state.c",
+    "size": 10576,
+    "crc32": "4b5278c3",
+    "extracted": true,
+    "sha256": "a2b4e66008c2552bc89c05e5c414aa3c055018db093744527deb849b1e16eabe"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_cmd_state.h",
+    "size": 3664,
+    "crc32": "b6af1ff1",
+    "extracted": true,
+    "sha256": "e8989a34e6a5cfd84aaf4fe67aa4e0ce5458da1d6e135bc4e225ba90eb190a1a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_command.c",
+    "size": 10165,
+    "crc32": "38aac4da",
+    "extracted": true,
+    "sha256": "487e60eb24a3b9c8686a24607b6b539a08093d3775baf1d6b932c5394a96a432"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_command.h",
+    "size": 2655,
+    "crc32": "14b13c33",
+    "extracted": true,
+    "sha256": "78552d8acd20d6bceb725fae999f273c86a0855b7f4ee5ee4412d900bd2e0bd8"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_dynamics.yaml",
+    "size": 4999,
+    "crc32": "ed9f71be",
+    "extracted": true,
+    "sha256": "2228d1a6429bc26aa62f92058ed4c78d1c4f8cdad38b0e88aa0a38df10ea1052"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_executor.c",
+    "size": 15189,
+    "crc32": "8c6bb9a5",
+    "extracted": true,
+    "sha256": "c02a2cf17095238fc083f1ae71131f6a4e56e00f19438fd888589cf3b499364d"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_executor.h",
+    "size": 1223,
+    "crc32": "dfeedf42",
+    "extracted": true,
+    "sha256": "78067eed0a741c86dd4ebaabb0ac43e62467e318e9ff6802555c8aef79286888"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_feedback.c",
+    "size": 41257,
+    "crc32": "a59f6404",
+    "extracted": true,
+    "sha256": "bfcc92d8c7d8d503d7595ea378187b3e12af57e48ad4c9e36399e0ebae527075"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_feedback.h",
+    "size": 6343,
+    "crc32": "c46123b4",
+    "extracted": true,
+    "sha256": "3ab09c3c2f1a5e2f39c997402aacf71dfb7e7d0b0f8dbc5703f818a603c76248"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_parameters.c",
+    "size": 11852,
+    "crc32": "0b74191a",
+    "extracted": true,
+    "sha256": "7e94b9527a287f76254c2d425e4133d9e64ff29d4fb5bafc915df20917bb3265"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_parameters.h",
+    "size": 2657,
+    "crc32": "6ebd8849",
+    "extracted": true,
+    "sha256": "e623aa521b159921148f743d96a7a015601621a8c17f80e97941005b25e9bcdb"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_predictor.c",
+    "size": 3683,
+    "crc32": "65ebdc54",
+    "extracted": true,
+    "sha256": "0b398c36dbf1eb55ce410d2f4b8871891099ba4224f48035749e83b07957e613"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_predictor.h",
+    "size": 1092,
+    "crc32": "b4283b94",
+    "extracted": true,
+    "sha256": "c1d53fff4801e75859a40cc740828e66eb1cddba4f5550e2f1df06706075c3a0"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_simulator.py",
+    "size": 273,
+    "crc32": "8c68d813",
+    "extracted": true,
+    "sha256": "d83618bb0b84f49cf84f7127e50dc2d6e531a8f8d102229a50cc7087cde705dc"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_simulator_gui.py",
+    "size": 48493,
+    "crc32": "104f50d7",
+    "extracted": true,
+    "sha256": "fdd1b3db632b088052a2c225293dddc7f4507de5bdb81be5555dd6daf9571766"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_state.c",
+    "size": 4467,
+    "crc32": "b8c23b86",
+    "extracted": true,
+    "sha256": "079253a55d60bea853ec156319318acf82b7434fd70eb389706d3aaf609d1171"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/drive_state.h",
+    "size": 2753,
+    "crc32": "f6ffe8b1",
+    "extracted": true,
+    "sha256": "f429397a1a2d0ce17d400430f1aad4665371385602736bf6c41e8a20f346c95c"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/gcc-main.err",
+    "size": 0,
+    "crc32": "00000000",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/gcc-main.out",
+    "size": 0,
+    "crc32": "00000000",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/gcc-telem.err",
+    "size": 0,
+    "crc32": "00000000",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/gcc-telem.out",
+    "size": 0,
+    "crc32": "00000000",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/gcc.err",
+    "size": 0,
+    "crc32": "00000000",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/gcc.out",
+    "size": 0,
+    "crc32": "00000000",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/heading_reference.yaml",
+    "size": 1662,
+    "crc32": "79a3cedc",
+    "extracted": true,
+    "sha256": "1454c1d1734dd1e21a34e518dc782ccbaf3a74907949604ab8c917955a7b3567"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/heartbeat.c",
+    "size": 2113,
+    "crc32": "09f2b2d5",
+    "extracted": true,
+    "sha256": "5bf6ab8c651d0d6db8d90afb821ede4c92e8e4eb9b97c623a30f7d321640db12"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/heartbeat.h",
+    "size": 902,
+    "crc32": "c12d394a",
+    "extracted": true,
+    "sha256": "d51795a0d3aaa6593e399775e295d3e04177330000f56685b9950b118ed0ab40"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/imu_mounting.yaml",
+    "size": 3071,
+    "crc32": "79d0b54b",
+    "extracted": true,
+    "sha256": "dd13e261712da3bde93e70de092fa02c58b57d0a640d9ba61d84a3182ba3a528"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/imu_multicast_receiver.c",
+    "size": 11003,
+    "crc32": "0c7de9be",
+    "extracted": true,
+    "sha256": "35e452d5c9f3372918d81a42d9ec0f127e8ee3a5c2cd2cb48dc30e35ae371f0e"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/imu_multicast_receiver.h",
+    "size": 324,
+    "crc32": "f868cfb2",
+    "extracted": true,
+    "sha256": "cd4db5cf5f4b38283f13ee56093b18f6daed0a58e81fb7fc7cc71341e7ba23a7"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/imu_state.c",
+    "size": 5225,
+    "crc32": "00c91f2b",
+    "extracted": true,
+    "sha256": "1038956581a80547f37911a11cd49d8b2c43061bea5c90eb3246026b68757256"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/imu_state.h",
+    "size": 1564,
+    "crc32": "77afe893",
+    "extracted": true,
+    "sha256": "012d1fe7f5f093a4b2851ebf524c94608b7b2709ba57e15c2df21f8cd4dcce9a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/ini.c",
+    "size": 58152,
+    "crc32": "75b3d452",
+    "extracted": true,
+    "sha256": "66d75b0a507238d4eb9e3a60cb1a8341e450802acac3a588c9bf00e3227d50b4"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/ini.h",
+    "size": 11295,
+    "crc32": "3a9ca888",
+    "extracted": true,
+    "sha256": "df51167238ce09424ea07f91f595b6a58abac0762115848ed1598361a2454fc0"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/io_inversion.h",
+    "size": 1056,
+    "crc32": "aa0345a3",
+    "extracted": true,
+    "sha256": "3164d9aadba657f4d035ccd3914979393fc05aae0ea9feee22eb82d9d07849cd"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/io_service.c",
+    "size": 2564,
+    "crc32": "ceda10a2",
+    "extracted": true,
+    "sha256": "a776f011f5ca3fea260da60e2ad5bbc85f45a0d267d7eab4727b79987b123ea5"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/io_service.h",
+    "size": 2516,
+    "crc32": "7775d14b",
+    "extracted": true,
+    "sha256": "e28a7d503035479cc755d049b51fe8b78542e541019c7f1ae0d749bf447d5547"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/json_utils.c",
+    "size": 2333,
+    "crc32": "dd2e973e",
+    "extracted": true,
+    "sha256": "b6d8e10e21729fe8a75cf7e97283e6c5bd9be9fb6f0cbf98690e60138796761a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/json_utils.h",
+    "size": 410,
+    "crc32": "a378a0db",
+    "extracted": true,
+    "sha256": "1cfd1ef318966d8f02191392666c1254262c1c19439a6bad78745fca8c30b5cb"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lcu-drive.service",
+    "size": 417,
+    "crc32": "1d672d63",
+    "extracted": true,
+    "sha256": "78531de17fdd2f0ac7f0d020a2c0c2a7042a7c7b83e02175e6a23f68ca519db5"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lcu_comm.c",
+    "size": 14577,
+    "crc32": "226d68cb",
+    "extracted": true,
+    "sha256": "de910a77eacb0a6639c9805caa95c2dc4e495907d7eb05e1b36fa061663ecbbe"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lcu_comm.h",
+    "size": 2471,
+    "crc32": "b900fe7c",
+    "extracted": true,
+    "sha256": "f19c7b5c6c5bb09b00e65e516a7a7b8e1bb1bc883c2eef16cd5d24f3a6a414c5"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lcu_multicast_structs.md",
+    "size": 23925,
+    "crc32": "2b6e0211",
+    "extracted": true,
+    "sha256": "a28037ed13eab187eae0c059a89c70662d0db8076f677af2297b64b6ddf7e9d9"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lcu_time.c",
+    "size": 1186,
+    "crc32": "619f7e23",
+    "extracted": true,
+    "sha256": "a54a8f1b0fd5577b0d219efb7e6dfa9a09e58d3353d91f04931ef6e72bed6aeb"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lcu_time.h",
+    "size": 304,
+    "crc32": "02ab3ac1",
+    "extracted": true,
+    "sha256": "71419058efe2ec47f999bf7a174e8cc9e4be1270ff5274221eba1421e22c2de7"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lock_status.c",
+    "size": 7652,
+    "crc32": "add0756f",
+    "extracted": true,
+    "sha256": "f62c9464df28e3789d41c140ef83919d4b21be40980e2045df6b2e7115f67f70"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/lock_status.h",
+    "size": 960,
+    "crc32": "78f5072c",
+    "extracted": true,
+    "sha256": "595cf142ab56cae8d917d6cb516c80ce919c9e46cc0df938b6693f370889408e"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logging.h",
+    "size": 2157,
+    "crc32": "e41a85ca",
+    "extracted": true,
+    "sha256": "dc7e0405d00b8e9a37d8f3d8468c1db32fcc7de5edf4047c8ce15ac2eb9ccb6a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260812_110850.log",
+    "size": 41120396,
+    "crc32": "669669a8",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260813_115138.log",
+    "size": 3300793,
+    "crc32": "27968839",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260813_115355.log",
+    "size": 13789696,
+    "crc32": "a873a895",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260824_110137.log",
+    "size": 2572526,
+    "crc32": "3d070b15",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260824_110330.log",
+    "size": 273387222,
+    "crc32": "796d5471",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260824_120622.log",
+    "size": 326893781,
+    "crc32": "d173de76",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260824_125046.log",
+    "size": 281339451,
+    "crc32": "264985a3",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260825_152627.log",
+    "size": 82577688,
+    "crc32": "c6ca4e1e",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260902_094913.log",
+    "size": 499218465,
+    "crc32": "c6170e56",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260902_110814.log",
+    "size": 127852106,
+    "crc32": "48ae4a74",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260909_142922.log",
+    "size": 519599929,
+    "crc32": "33b8f7b9",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260909_160641.log",
+    "size": 164301154,
+    "crc32": "3d5cc884",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260918_152012.log",
+    "size": 317414672,
+    "crc32": "0850fc2d",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260918_161556.log",
+    "size": 86589272,
+    "crc32": "123771f8",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260924_111127.log",
+    "size": 300548471,
+    "crc32": "80dc4a83",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260924_120820.log",
+    "size": 258589734,
+    "crc32": "c1af3934",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260928_092956.log",
+    "size": 135456312,
+    "crc32": "8f35c8fa",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260928_095226.log",
+    "size": 362024396,
+    "crc32": "1c7c3f94",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260928_140102.log",
+    "size": 735982777,
+    "crc32": "c47c3171",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260928_154245.log",
+    "size": 107741184,
+    "crc32": "53b20c6f",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260928_161202.log",
+    "size": 363784341,
+    "crc32": "b162dc67",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260928_172221.log",
+    "size": 7448905,
+    "crc32": "33cc6d01",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260929_100945.log",
+    "size": 374558720,
+    "crc32": "d18ddd43",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260929_110218.log",
+    "size": 239857331,
+    "crc32": "65597d80",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260929_113620.log",
+    "size": 35849985,
+    "crc32": "2579538e",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260929_114128.log",
+    "size": 185331614,
+    "crc32": "97bf2169",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20260929_123938.log",
+    "size": 8558378,
+    "crc32": "23735436",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/logs/drive_control_20261123_125658.log",
+    "size": 62247,
+    "crc32": "875f51cf",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/main.c",
+    "size": 146623,
+    "crc32": "2134aad9",
+    "extracted": true,
+    "sha256": "a8a545f4741679d797f0ef6b30402d6dd301c6ce7b5b773319002aa93c878fd9"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/makefile",
+    "size": 5067,
+    "crc32": "7410c037",
+    "extracted": true,
+    "sha256": "a63e18b36d5942384fa91c71567e83efc6917256ba804059e2ca50b9e0deeaa4"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/modbus_functions.c",
+    "size": 56114,
+    "crc32": "4a49f3a1",
+    "extracted": true,
+    "sha256": "d308690ed843f215ea4dd51fa0b0458b1176f8e4bfb5671c15a9c3504d77694a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/modbus_functions.h",
+    "size": 7284,
+    "crc32": "214f4267",
+    "extracted": true,
+    "sha256": "b5004fcd11c81bbb027b41d1c3ca11ed393243af2a31f6535a2474a7f1d318b0"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/mount_alignment.yaml",
+    "size": 1613,
+    "crc32": "3be316ec",
+    "extracted": true,
+    "sha256": "752f5360de9d77b575d24064abe646c23a28fc4d1780a90f9a74943d57897861"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/mqtt_client.c",
+    "size": 8717,
+    "crc32": "9c1a31b0",
+    "extracted": true,
+    "sha256": "ecc989eed3a83e9506568bbaa6e470eca9eedca6e9b5b11910a9965d034d7eec"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/mqtt_client.h",
+    "size": 1219,
+    "crc32": "ceb95f99",
+    "extracted": true,
+    "sha256": "6c95398de1e3ee5331157b52e3086185ed24b153cc137b4a8c659dc745b9645a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/mqtt_outbox.c",
+    "size": 9511,
+    "crc32": "53ccf900",
+    "extracted": true,
+    "sha256": "fe9228e2bfbdbb7cd76f60853f188e8a5af65f4d9b249c8ac1100cf708299c08"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/mqtt_outbox.h",
+    "size": 3464,
+    "crc32": "7ccb2ab4",
+    "extracted": true,
+    "sha256": "218a5030d01d0ae8e14a7e0f6f93530b4446cb27bd6ef740b436efdbbaa5d8fd"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/multicast_telemetry_structs.json",
+    "size": 28358,
+    "crc32": "d983feaf",
+    "extracted": true,
+    "sha256": "09757c087bed5310b11878046073621d785138a554a7c74ef45f8eb56b777a0e"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/ack_builder.o",
+    "size": 12368,
+    "crc32": "277b8f31",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/app_health.o",
+    "size": 3168,
+    "crc32": "85707ba8",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/can_protocol.o",
+    "size": 2408,
+    "crc32": "4f303a42",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/can_telemetry_provider.o",
+    "size": 9752,
+    "crc32": "ec06e7b8",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/can_transport.o",
+    "size": 3640,
+    "crc32": "4a37521b",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/cJSON.o",
+    "size": 43544,
+    "crc32": "3ef69467",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/cmd_queue.o",
+    "size": 4208,
+    "crc32": "00933d0c",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/command_handler.o",
+    "size": 2128,
+    "crc32": "6055c285",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/command_parser.o",
+    "size": 21320,
+    "crc32": "8cee2df9",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/command_timing.o",
+    "size": 11128,
+    "crc32": "6bbe1c86",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/digital_io_provider.o",
+    "size": 4696,
+    "crc32": "8fdf2929",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/dio_multicast_client.o",
+    "size": 24096,
+    "crc32": "158f2991",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_can.o",
+    "size": 36960,
+    "crc32": "304847b6",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_cmd_state.o",
+    "size": 7144,
+    "crc32": "292bf293",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_command.o",
+    "size": 8280,
+    "crc32": "f421e0ec",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_executor.o",
+    "size": 12120,
+    "crc32": "74186ff4",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_feedback.o",
+    "size": 32232,
+    "crc32": "3d5d895d",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_parameters.o",
+    "size": 10928,
+    "crc32": "86c1a6a7",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_predictor.o",
+    "size": 3352,
+    "crc32": "ddf6badf",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/drive_state.o",
+    "size": 3536,
+    "crc32": "03619b8b",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/heartbeat.o",
+    "size": 3288,
+    "crc32": "8dd967b2",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/imu_multicast_receiver.o",
+    "size": 11312,
+    "crc32": "3bba667d",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/imu_state.o",
+    "size": 6216,
+    "crc32": "74d9177c",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/ini.o",
+    "size": 64736,
+    "crc32": "94871c54",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/io_service.o",
+    "size": 4176,
+    "crc32": "2d37c629",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/json_utils.o",
+    "size": 4144,
+    "crc32": "87179b6c",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/lcu_comm.o",
+    "size": 9880,
+    "crc32": "cfb67504",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/lcu_time.o",
+    "size": 1512,
+    "crc32": "e1f95d79",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/lock_status.o",
+    "size": 6584,
+    "crc32": "79cea824",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/main.o",
+    "size": 108648,
+    "crc32": "d15fd1a4",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/modbus_functions.o",
+    "size": 28408,
+    "crc32": "6eb0e94e",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/publish_outbox.o",
+    "size": 8664,
+    "crc32": "c12c515a",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/session_log.o",
+    "size": 12488,
+    "crc32": "64606433",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/stabiliser_config.o",
+    "size": 26368,
+    "crc32": "e95a8e41",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/stabiliser_core.o",
+    "size": 8360,
+    "crc32": "14bf2555",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/stabiliser_feedback.o",
+    "size": 2512,
+    "crc32": "adc9afbf",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/telemetry.o",
+    "size": 27936,
+    "crc32": "dedb5db0",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/transport.o",
+    "size": 19344,
+    "crc32": "109e7285",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/obj/linux/wcs_io_commands.o",
+    "size": 15432,
+    "crc32": "804217f4",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/publish_outbox.c",
+    "size": 9946,
+    "crc32": "9dbde031",
+    "extracted": true,
+    "sha256": "b64ad9020303523042b966da102603b34d6e0de9ce47564c63c8d6de0ba4b9d2"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/publish_outbox.h",
+    "size": 3843,
+    "crc32": "e440a219",
+    "extracted": true,
+    "sha256": "937e2741c2eb8e0c2209dfdf58d2351301dd11d08aed6d2d662a6e42025022be"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/README.md",
+    "size": 33979,
+    "crc32": "28cea7dd",
+    "extracted": true,
+    "sha256": "f4c025764b1134087d11c9ece174e43da42c00cbe083c6fed9afdd4a939c82d2"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/refactor.txt",
+    "size": 20562,
+    "crc32": "616670ac",
+    "extracted": true,
+    "sha256": "89e95f0012121a17e087f1a8589821d22900b7015e4dc929073f0c7bf7631a98"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/report.xml",
+    "size": 538176,
+    "crc32": "c4db377d",
+    "extracted": true,
+    "sha256": "753bcb6133e332b8874464ec04bff0663378fd89facc9bc95b2ae1ebe30aca53"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/safety_policy.yaml",
+    "size": 2942,
+    "crc32": "56dbb2c6",
+    "extracted": true,
+    "sha256": "6b825563a80a0f32502b9ef7957bc2f8c2ac4631ba4725b280b66fc0c052140a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/Scorpio_CAN_protocol_latest.pdf",
+    "size": 1077147,
+    "crc32": "850f034f",
+    "extracted": true,
+    "sha256": "528c6e268b1bbcf16a9645c0a6e8e32758c1a01dd66a9ec13b86f6e02dec3a6d"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/Scorpio_Modbusframe-1.pdf",
+    "size": 1375681,
+    "crc32": "fa19d2a1",
+    "extracted": true,
+    "sha256": "ad8f33a75bc666a9d9e6367c9e006dee73448855aac5e21212d44d208b1d363e"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/Scorpio_Modbusframe.pdf",
+    "size": 1328082,
+    "crc32": "90675ef3",
+    "extracted": true,
+    "sha256": "187c25fd0c64ec2b6c06cb698f028eceaf90b23bbf1f17d700b5ea5f9d8e7879"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/session_log.c",
+    "size": 11052,
+    "crc32": "00529831",
+    "extracted": true,
+    "sha256": "c841715c71453c003e0fc06f560d6a73591d5d0901f6a801dcb4c06f96ac59db"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/session_log.h",
+    "size": 1327,
+    "crc32": "32ca1e67",
+    "extracted": true,
+    "sha256": "c1155723c2627483fa4c4bbe933ab394716ae44e77b11663fb0421ebb682a98a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/source_measurement_id.h",
+    "size": 112,
+    "crc32": "0c7b9026",
+    "extracted": true,
+    "sha256": "a8f6a0ff35eccc9d32b46eeb15650b4f1848f5e520a7909951675df333d10e7b"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/stabiliser_config.c",
+    "size": 24228,
+    "crc32": "c0370d34",
+    "extracted": true,
+    "sha256": "f21c6a172804566ed9f9e2695b353f4910ed2ca11ba70b4f3e8f449493a673fe"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/stabiliser_config.h",
+    "size": 2264,
+    "crc32": "699987ff",
+    "extracted": true,
+    "sha256": "7141f57b45149919023ce545fbb5dfb17a6776edd12a9ee42ea439ed2546f616"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/stabiliser_core.c",
+    "size": 10457,
+    "crc32": "3fceb953",
+    "extracted": true,
+    "sha256": "6cb9a1e621cf2ea0cfc2b845a367b258bbfb91bb85b16141950642db290c8e1c"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/stabiliser_core.h",
+    "size": 1461,
+    "crc32": "0469c61b",
+    "extracted": true,
+    "sha256": "8462fec5ca6108e4857e079475616283844389784d1282a357bd8b5090a4d6ce"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/stabiliser_feedback.c",
+    "size": 2056,
+    "crc32": "ed4b84e3",
+    "extracted": true,
+    "sha256": "e982d44ca6af509179f4bb89fed53a091c6b322a25ce608be323a1326f43ee9a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/stabiliser_feedback.h",
+    "size": 464,
+    "crc32": "bcf0fd07",
+    "extracted": true,
+    "sha256": "1386c1fa9322a63c71865991582673495d5e0e0e2e9fe71b311cf11733566e53"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/stabiliser_modes.yaml",
+    "size": 4547,
+    "crc32": "2aeefb18",
+    "extracted": true,
+    "sha256": "014e33b20897ab6149724e4f4c1db6a07218a640d7a7a3eec52cce9782a76167"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/StaticDI.c",
+    "size": 4936,
+    "crc32": "cd9e0ee4",
+    "extracted": true,
+    "sha256": "0bfa7b8b593b7f79c5e5531381d8c234d16aed9c965cb35713b085156855cdf6"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/StaticDO.c",
+    "size": 5069,
+    "crc32": "bc564749",
+    "extracted": true,
+    "sha256": "f80599d9c310684e312c316f74711540d59d21582573c281e0361aebbf164270"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/syntax.err",
+    "size": 0,
+    "crc32": "00000000",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/telemetry.c",
+    "size": 37585,
+    "crc32": "74835d1b",
+    "extracted": true,
+    "sha256": "546734d9e64ce8046fbf179d8c8fa6053df0dd5d5d2107b34d2f769f4ade34a0"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/telemetry.h",
+    "size": 2716,
+    "crc32": "b224874a",
+    "extracted": true,
+    "sha256": "dc511414038a4c6eb1f3068fae2f87b0a94c973140c1ce781bcaf2fd2d4e9b68"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/telemetry_mux.c",
+    "size": 2825,
+    "crc32": "958f8ec7",
+    "extracted": true,
+    "sha256": "93c8d92f93b9ab26a43eb60d2e2eb792da943a5ad96554d35591fbb52a251ffd"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/telemetry_mux.h",
+    "size": 599,
+    "crc32": "1f32aa2c",
+    "extracted": true,
+    "sha256": "48907080d4f9acb33bbaa6947307946fd011192fc84015ff991a700588037e37"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/Test.md",
+    "size": 8515,
+    "crc32": "f8517ef4",
+    "extracted": true,
+    "sha256": "9133b6cd12925d79597f6be72a4c562006c0e1cd8a60d54f8e99b21295f1bcf6"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/timing_network.yaml",
+    "size": 2878,
+    "crc32": "d2028a7e",
+    "extracted": true,
+    "sha256": "22976b0533876a1327a1d93fc6f87d6b28964a7e808878393c32dab2ee279d9b"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/can_bus_harness.c",
+    "size": 13262,
+    "crc32": "72474d90",
+    "extracted": true,
+    "sha256": "7c181171a4a9d0e544e279a6e154568500d212ecd4bf536daf28ac2be5577f40"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/cppcheck/misra_posix_defs.h",
+    "size": 2239,
+    "crc32": "46489045",
+    "extracted": true,
+    "sha256": "5a7ecc7f46f9687b3b8af6dcf6d0506108c937e8aeb4faf4f19cbbb820589c92"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/cppcheck/run_misra_report.ps1",
+    "size": 766,
+    "crc32": "c2b55589",
+    "extracted": true,
+    "sha256": "8241e346c571629fec3508ade8e9cb1c62ea888ca4f723f5b5df68f0790cdb7d"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/cppcheck/run_misra_report.sh",
+    "size": 840,
+    "crc32": "f46194de",
+    "extracted": true,
+    "sha256": "5eeccc0c6cfe95ec1fa49301e0cdd26e8e861fde4bfc116526f1ed89b652a986"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/drive_feedback_unit_tests.c",
+    "size": 943,
+    "crc32": "b7ed5818",
+    "extracted": true,
+    "sha256": "0f6f8624deb9eed1123ecad4df44658e4f39bda6647326c3f620ecba5b2d51c6"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/estimate_telemetry_latency.py",
+    "size": 34883,
+    "crc32": "0d17c279",
+    "extracted": true,
+    "sha256": "bcdca02a3abd74b719693a76c8cd7f4755aa02a50bf91aa65977fe875292cb37"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/io_unit_tests.c",
+    "size": 2874,
+    "crc32": "556c2328",
+    "extracted": true,
+    "sha256": "bb6de759b170ce01a7df5fcafc5321a338f03a750df09b37ce79cb30d71ceff7"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/modbus_priority_tests.c",
+    "size": 14242,
+    "crc32": "21cb9abe",
+    "extracted": true,
+    "sha256": "ee2b1eff2b13bafbd520de8774995c0904603ff7ee55b305589ae4cb6e5e6e8b"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/qt6_lcu_monitor/lcu_monitor_qt6.py",
+    "size": 50724,
+    "crc32": "4584e978",
+    "extracted": true,
+    "sha256": "50ea017b190d2ff90705c0dcbe89a4e3023142d805b7fe06d527df044ab08f3b"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/qt6_lcu_monitor/README.md",
+    "size": 939,
+    "crc32": "f00bdd88",
+    "extracted": true,
+    "sha256": "fe2c7dbfc6be4239863ae574107f401da5d20bceb90e4e6570821b1c4609c47a"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/qt6_lcu_monitor/requirements.txt",
+    "size": 16,
+    "crc32": "2493bb1c",
+    "extracted": true,
+    "sha256": "5cbc8aa2a7d15171857159d8cb5eedafdfb2f8119bf4939f94c60d52027c5521"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/qt6_lcu_monitor/__pycache__/lcu_monitor_qt6.cpython-311.pyc",
+    "size": 84453,
+    "crc32": "ce3b5a28",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/tools/tracker_can_limiter_dry_run.c",
+    "size": 9114,
+    "crc32": "2ff7efc8",
+    "extracted": true,
+    "sha256": "f5e7d4d711ec99296b1de60c7e28d225bddcf6f67eab0ba61505d7024b229ad3"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/transport.c",
+    "size": 21130,
+    "crc32": "62f91a18",
+    "extracted": true,
+    "sha256": "c2cf5ef21dfaa5435cfa40432144e14aca5c5229c6a62adfcd19ed478a815182"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/transport.h",
+    "size": 5445,
+    "crc32": "74eb132c",
+    "extracted": true,
+    "sha256": "9fcb0dfe865889b98a2186d8f0113f9a230c7758e4621968dd1c9dd2befb6fc6"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/vendor/controlcan/controlcan.h",
+    "size": 2841,
+    "crc32": "1b2970ae",
+    "extracted": true,
+    "sha256": "9ecd81e9f492139203f716e73f31ff27555cca8b33600b91f127cbed76e57363"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/vendor/controlcan/libcontrolcan.a",
+    "size": 59294,
+    "crc32": "1f2586f2",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/vendor/controlcan/libcontrolcan.so",
+    "size": 89152,
+    "crc32": "b393c2f2",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/vendor/ControlCAN.dll",
+    "size": 319488,
+    "crc32": "70ef8114",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/vendor/ControlCAN.lib",
+    "size": 6956,
+    "crc32": "6fd5ede9",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/wcs_client.py",
+    "size": 6956,
+    "crc32": "a3fbe535",
+    "extracted": true,
+    "sha256": "2cfae0d417087baf24b328377d9eaa6a99b90b65734908627e775897d8cacb58"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/wcs_io_commands.c",
+    "size": 18202,
+    "crc32": "47d7ff33",
+    "extracted": true,
+    "sha256": "5245e42b8890a4531b7ae4c38223783735adfcf18ac486aa071948fe790c82f6"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/wcs_io_commands.h",
+    "size": 2438,
+    "crc32": "974e95e6",
+    "extracted": true,
+    "sha256": "6881e8c22303a3691075b4e0b151b8e5a95059184fc421a98f7e2cb3fc8057b6"
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/window_2008_2011.log",
+    "size": 23410229,
+    "crc32": "543347d2",
+    "extracted": false
+  },
+  {
+    "path": "DRIVE_LCU_WCS_MQTT/__pycache__/wcs_client.cpython-313.pyc",
+    "size": 9343,
+    "crc32": "dacbd4b2",
+    "extracted": false
+  }
+]

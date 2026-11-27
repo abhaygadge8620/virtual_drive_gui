@@ -1,0 +1,20 @@
+[
+  {
+    "configuration": "drive_simulator/config.ini",
+    "ready": "SIL listening on ('127.0.0.1', 53011); peer ('127.0.0.1', 53010)",
+    "client_exit_code": 0,
+    "server_exit_code": 0,
+    "client_output": "Probe: (1, 0)\nTILT raw cdeg: 35000 PAN raw cdeg: 0\nTILT raw cdeg: 34990 PAN raw cdeg: 10\nTILT raw cdeg: 34952 PAN raw cdeg: 48\nTILT raw cdeg: 34891 PAN raw cdeg: 109\nTILT raw cdeg: 34824 PAN raw cdeg: 176\nTILT raw cdeg: 34730 PAN raw cdeg: 270\nTILT raw cdeg: 34640 PAN raw cdeg: 360\nTILT raw cdeg: 34540 PAN raw cdeg: 460\nTILT raw cdeg: 34420 PAN raw cdeg: 580\nTILT raw cdeg: 34330 PAN raw cdeg: 670\nTILT raw cdeg: 34221 PAN raw cdeg: 780\nTILT raw cdeg: 34137 PAN raw cdeg: 880\nTILT raw cdeg: 34078 PAN raw cdeg: 970\nTILT raw cdeg: 34029 PAN raw cdeg: 1080\nTILT raw cdeg: 34002 PAN raw cdeg: 1210\nTILT raw cdeg: 34000 PAN raw cdeg: 1279\nTILT raw cdeg: 34000 PAN raw cdeg: 1384\nTILT raw cdeg: 34000 PAN raw cdeg: 1447\nTILT raw cdeg: 34000 PAN raw cdeg: 1480\nTILT raw cdeg: 34000 PAN raw cdeg: 1498\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nSoftware peer exchange passed\n",
+    "client_stderr": "",
+    "server_stderr": ""
+  },
+  {
+    "configuration": "drive_simulator/config.virtual-adapter.ini",
+    "ready": "SIL listening on ('169.254.214.170', 53011); peer ('169.254.214.171', 53010)",
+    "client_exit_code": 0,
+    "server_exit_code": 0,
+    "client_output": "Probe: (1, 0)\nTILT raw cdeg: 35000 PAN raw cdeg: 0\nTILT raw cdeg: 34992 PAN raw cdeg: 6\nTILT raw cdeg: 34968 PAN raw cdeg: 29\nTILT raw cdeg: 34904 PAN raw cdeg: 90\nTILT raw cdeg: 34840 PAN raw cdeg: 152\nTILT raw cdeg: 34750 PAN raw cdeg: 240\nTILT raw cdeg: 34660 PAN raw cdeg: 360\nTILT raw cdeg: 34520 PAN raw cdeg: 470\nTILT raw cdeg: 34420 PAN raw cdeg: 570\nTILT raw cdeg: 34350 PAN raw cdeg: 640\nTILT raw cdeg: 34240 PAN raw cdeg: 750\nTILT raw cdeg: 34152 PAN raw cdeg: 850\nTILT raw cdeg: 34078 PAN raw cdeg: 960\nTILT raw cdeg: 34026 PAN raw cdeg: 1080\nTILT raw cdeg: 34005 PAN raw cdeg: 1170\nTILT raw cdeg: 34000 PAN raw cdeg: 1270\nTILT raw cdeg: 34000 PAN raw cdeg: 1348\nTILT raw cdeg: 34000 PAN raw cdeg: 1432\nTILT raw cdeg: 34000 PAN raw cdeg: 1471\nTILT raw cdeg: 34000 PAN raw cdeg: 1496\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nTILT raw cdeg: 34000 PAN raw cdeg: 1500\nSoftware peer exchange passed\n",
+    "client_stderr": "",
+    "server_stderr": ""
+  }
+]
